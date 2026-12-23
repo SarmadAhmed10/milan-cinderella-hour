@@ -20,7 +20,7 @@ Project work for *Data Visualization* 2026/27, University of Milano-Bicocca. Sar
 
 | Folder | What it holds |
 |---|---|
-| [`report/`](report) | the PDF |
+| [`report/`](report) | the PDF, and [every number of it](report/every-number.md) followed back to its file |
 | [`data/raw/`](data/raw) | the files as I downloaded them on 23 December 2026, never edited, with their [fingerprints](data/raw/checksums.csv) |
 | [`data/processed/`](data/processed) | the cleaned tables, the data behind each chart, the checks, and [`facts.json`](data/processed/facts.json) with every number of the report |
 | [`scripts/`](scripts) | every transformation, numbered in the order in which it runs |
@@ -47,7 +47,7 @@ Project work for *Data Visualization* 2026/27, University of Milano-Bicocca. Sar
 3. Rules, the same for everybody: walks of at most 10 minutes at 4.5 km/h, streets 1.3 times longer than the straight line, 3 minutes before each ride.
 4. A neighbourhood is ON when at least half of its residents would be home within 60 minutes. It **goes dark** when it is OFF for an hour or more. Its **Cinderella hour** is the last minute before that. All the definitions are in [`night.py`](scripts/night.py).
 
-**Checks** ([`05_checks.py`](scripts/05_checks.py)): the times of one tram stop are the same as on ATM's website, [40 of 40](exercises/ex04-check-with-atm-website.md); a second trip planner with a different method gives the same time for all 128,280 arrivals compared; Monday to Thursday the same 38 neighbourhoods go dark, on Sunday 36 of them, and on Friday the same 24 as on Saturday; ten other sets of rules move the number of dark neighbourhoods on Tuesday between 25 and 44, but Saturday is always better.
+**Checks** ([`05_checks.py`](scripts/05_checks.py)): the times of one tram stop are the same as on ATM's website, [40 of 40](exercises/ex04-check-with-atm-website.md); a second trip planner with a different method gives the same time for all 128,280 arrivals compared; Monday to Thursday the same 38 neighbourhoods go dark, on Sunday 36 of them, and on Friday the same 24 as on Saturday; nine other sets of rules move the number of dark neighbourhoods on Tuesday between 25 and 44, but Saturday is always better. Which neighbourhoods go dark on each of the seven nights is in [this table](data/processed/checks_c_neighbourhoods_by_night.csv). At the end, [`14_every_number.py`](scripts/14_every_number.py) calculates the numbers of the report again with other code and compares them with the printed PDF.
 
 ## How to run it again
 
@@ -64,6 +64,11 @@ Rscript 07_charts.R                     # needs ggplot2, dplyr, tidyr, svglite, 
 ../.venv/bin/python 08_finish_rawgraphs.py
 ../.venv/bin/python 09_facts.py
 ../.venv/bin/python 10_piano_page.py    # needs ffmpeg
+../.venv/bin/python colour_blind.py
+../.venv/bin/python 12_accessibility_report.py
+../.venv/bin/python 11_report.py        # needs Node and Google Chrome
+../.venv/bin/python 14_every_number.py  # every number of the PDF, calculated again
+../.venv/bin/python 15_screen_reader.py # what a screen reader gets from the PDF
 ```
 
 Made with Python 3.9.6 and R 4.6.1 on a Mac.
@@ -79,7 +84,7 @@ Checked on 23 December 2026.
 | [Train timetable, GTFS (3z4k-mxz9)](https://www.dati.lombardia.it/Mobilit-e-trasporti/Orario-Ferroviario-Regionale-Gtfs/3z4k-mxz9/about_data) | Trenord, on the portal of the Lombardy Region | CC BY 4.0, on the page of the dataset | [Legal notes, section 5](https://www.dati.lombardia.it/stories/s/ide6-ffgv): the licence is the one written in the metadata of each dataset; always cite the source. The [FAQ](https://www.dati.lombardia.it/faq) of the portal still names another licence (IODL 2.0): I follow the legal notes |
 | [Census blocks 2021](https://www.istat.it/notizia/basi-territoriali-e-variabili-censuarie/) and [residents 2023](https://www.istat.it/notizia/dati-per-sezioni-di-censimento/) | Istat | CC BY 4.0 | [Legal notice](https://www.istat.it/en/legal-notice/): contents are CC BY 4.0 unless stated otherwise |
 
-Other material: the typeface Atkinson Hyperlegible (SIL Open Font License 1.1). No images, icons or maps by others.
+Other material: the typeface Atkinson Hyperlegible (SIL Open Font License 1.1). No images, icons or maps by others. All the code is in this repository and was written with AI (see below).
 
 **Nothing in this project comes from my Data Management project.**
 

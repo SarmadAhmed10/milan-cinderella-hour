@@ -1,8 +1,10 @@
 """Step 5. Can we trust the result? Six checks, each one written to data/processed/checks_*.csv
+To run only check C:  python 05_checks.py C
 
   A  a second, different trip planner must give the same minutes
   B  other rules (walks, changes, limit, lines) must not change the story
   C  all seven nights of the week: is Tuesday a normal weeknight, and Saturday a normal weekend night?
+     (checks_c_neighbourhoods_by_night.csv says which neighbourhoods go dark on each night)
   D  the midnight trap: what happens if we forget that a night has two service days
   E  rides that are too fast to be true (wrong stop positions or wrong times)
   F  the census against the city register, neighbourhood by neighbourhood (same day: 31 December 2023)
@@ -10,6 +12,7 @@
 import heapq
 import io
 import random
+import sys
 import zipfile
 from collections import defaultdict
 from multiprocessing import Pool
@@ -33,7 +36,7 @@ def summary(city, limit=HOUR, half=HALF):
     neighbourhoods = [kind(on[:, index] @ w / w.sum(), half) for index, w in groups]
     blocks = np.array([kind(column.astype(float)) == "goes dark" for column in on.T])
     two = (departures >= 26 * 60) & (departures < 27 * 60)
-    return dict(neighbourhoods_dark=neighbourhoods.count("goes dark"),
+    return dict(kinds=neighbourhoods, neighbourhoods_dark=neighbourhoods.count("goes dark"),
                 residents_dark=round(people[blocks].sum() / people.sum(), 3),
                 home_within_hour_02h=round((on[two] @ people / people.sum()).mean(), 3))
 
@@ -133,9 +136,21 @@ def check_c(job):
 
 
 if __name__ == "__main__":
+    jobs_b = [(name, night) for name in RULES for night in ("tue", "sat")]
+    jobs_c = [(n, e, m, False) for n, (e, m) in WEEK.items()] + [("Tuesday", *WEEK["Tuesday"], True)]
+
+    def save_c(c):
+        by_night = pd.DataFrame({r.night: r.kinds for r in c.itertuples() if r.service_days != "evening only"},
+                                index=pd.Index(sorted(homes.nil_id.unique()), name="nil_id"))
+        names = pd.read_csv(DATA / "neighbourhoods.csv").set_index("nil_id")[["neighbourhood", "residents"]]
+        names.join(by_night).to_csv(DATA / "checks_c_neighbourhoods_by_night.csv")
+        c.drop(columns="kinds").to_csv(DATA / "checks_c_all_nights.csv", index=False)
+
+    if sys.argv[1:] == ["C"]:
+        with Pool(8) as pool:
+            save_c(pd.DataFrame(pool.map(check_c, jobs_c, 1)))
+        sys.exit()
     with Pool(8) as pool:
-        jobs_b = [(name, night) for name in RULES for night in ("tue", "sat")]
-        jobs_c = [(n, e, m, False) for n, (e, m) in WEEK.items()] + [("Tuesday", *WEEK["Tuesday"], True)]
         a, b, c = pool.map_async(check_a, ["tue", "sat"]), pool.map_async(check_b, jobs_b, 1), pool.map_async(check_c, jobs_c, 1)
         a, b, c = pd.DataFrame(a.get()), pd.DataFrame(b.get()), pd.DataFrame(c.get())
 
@@ -159,7 +174,9 @@ if __name__ == "__main__":
     f = census.join(register.rename(columns={2023: "register_2023", 2025: "register_2025"}), how="outer")
     f["difference_2023"] = (f.census_2023 / f.register_2023 - 1).round(3)
 
-    for name, table in (("a_second_planner", a), ("b_other_rules", b), ("c_all_nights", c), ("f_census_register", f.reset_index())):
+    save_c(c)
+    b, c = b.drop(columns="kinds"), c.drop(columns="kinds")
+    for name, table in (("a_second_planner", a), ("b_other_rules", b), ("f_census_register", f.reset_index())):
         table.to_csv(DATA / f"checks_{name}.csv", index=False)
     e.to_csv(DATA / "checks_e_speeds.csv")
     pd.set_option("display.width", 200), pd.set_option("display.max_rows", 200)

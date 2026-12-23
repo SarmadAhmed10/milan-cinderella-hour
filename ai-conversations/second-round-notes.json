@@ -1,0 +1,181 @@
+{
+"toolu_01Xt9ey1woqnbP4at3RYYNQu": {
+"did": "Browser: read the text of the teacher's template, slide by slide"
+},
+"toolu_011ewQR86pWgG1ZTYgMd3qfJ": {
+"did": "Browser: read the rest of the template; listed the teacher's example files"
+},
+"toolu_01RhDkcfrgJxqq31P61VJEF1": {
+"did": "Browser: opened the teacher's complete example"
+},
+"toolu_01RssfY4bWH6LeSo2QHiXL68": {
+"did": "Browser: the same"
+},
+"toolu_01HSK1as2NuE6XAc3AtmjG3d": {
+"did": "Browser: the same"
+},
+"toolu_01VuivXHhKRc3JUf3uUsm5qu": {
+"did": "Browser: the same"
+},
+"toolu_01VmEi4fBzEGTAAhMdoxqiVs": {
+"did": "Browser: read the teacher's complete example, 21 pages"
+},
+"toolu_01LjviPhktpLocX26mAnVGnH": {
+"did": "Browser: the same, second half"
+},
+"toolu_01KCeoRLQaAo1DcMt65KwfyA": {
+"did": "Command: look at the state of the project folder"
+},
+"toolu_01GvaVtw7TxZbJKJAei9Ltrk": {
+"did": "Command: read the evidence of Exercises 1 and 7 again"
+},
+"toolu_01DsVaWACni6mUoamY8TpB3M": {
+"did": "Command: read the evidence of Exercises 4 and 11 again"
+},
+"toolu_01JrSqmmxujQix4x7jwx6xzg": {
+"did": "Command: read the evidence of Exercises 5, 6, 8, 9 and 10 again"
+},
+"toolu_01W6E3UMeXnsTr72yDgRu8R7": {
+"said": "Every part the exercises ask for is there, apart from the confirmation boxes in Exercise 1. Next I'll look at the submission page and its upload form (I won't upload or save anything), and read the teacher's filled-in examples."
+},
+"toolu_01X2gqQ5232GN7wiPJCRATnz": {
+"did": "Browser: looked at the submission page"
+},
+"toolu_01QBCxbt7nHawnXNvUGG4uVS": {
+"said": "The form takes exactly one PDF up to 20 MB, with no text box and no declaration to tick. I've left it without saving anything. Now the teacher's filled-in examples for the mandatory exercises and the AI appendix.",
+"did": "Browser: read the teacher's example of Exercise 1"
+},
+"toolu_01M3PJQwQqexWTzndha3r4fa": {
+"did": "Browser: read the teacher's examples of the AI appendix and of Exercise 7"
+},
+"toolu_014ceBP6y6sYydENHRvDQJ7A": {
+"did": "Browser: read the teacher's examples of Exercises 11 and 4"
+},
+"toolu_01P37M3jsZjWYEPtiiyhtW8y": {
+"said": "The submission form and the examples match what I planned. The last piece to check before editing is the public chat export. It has to include today's new messages without leaking anything private, so I'm reading that script and looking at how the pages look now.",
+"did": "Command: read the export script and search for open points"
+},
+"toolu_016Mr3jRkbMg2vT2ZRhzCfBY": {
+"did": "Command: turn every page of the PDF into a picture, to look at it"
+},
+"toolu_01R8wQn7CWdwNXz3e2cKJJsH": {
+"did": "Command: check Porta Romana, Quarto Oggiaro and Bicocca in the table"
+},
+"toolu_01KJo8YVuoZGvXENHTnujh3M": {
+"did": "Command: read the scripts that download and clean the data"
+},
+"toolu_012cjak9gSxJ7N5jQ2iSDx3Q": {
+"did": "Command: read the scripts that calculate trips, tables and numbers"
+},
+"toolu_019bBR8BJqoGVsPXS84ugK6u": {
+"said": "Reading my own scripts this closely paid off. The PDF says every number is read from one file, but some are typed by hand, and one is wrong: Exercise 11 changed four charts, not three. I'll recompute every number in the text from the data tables, so I'm reading the remaining scripts first.",
+"did": "Command: read the definitions, the trip planner and the reader of the timetables"
+},
+"toolu_01Rq23GY5ZSMd2aP9WpeLT4b": {
+"did": "Command: read the checks, the alternative texts and the counts of the merges"
+},
+"toolu_01AZvE7srs3ijep6xYREHwoX": {
+"did": "Command: read the scripts of the charts and the file with the numbers"
+},
+"toolu_01MmYQ2YS5ukt33GZNjQWZ4Z": {
+"said": "I found three more slips in the texts: a rule that sounds stricter than what the program does, \"the west between 00:34 and 00:41\" (it starts at 00:36), and the count of changed charts. I'm recomputing everything from the raw tables with separate code, including which neighbourhoods go dark on each of the seven nights.",
+"did": "Command: calculate the main numbers again with separate code"
+},
+"toolu_01CyPLMwhRYhnUYiDRVLBsxo": {
+"did": "Command: find which neighbourhoods go dark on each of the seven nights"
+},
+"toolu_015wzu2YwkNLZy39iensMoRy": {
+"did": "Command: check the metro times, the night lines and two example trips"
+},
+"toolu_01MqHiDMDzSRC7EKWct4YGkM": {
+"said": "Most claims hold, including the exact sets of neighbourhoods for all seven nights. Two notes on the first chart need more precise wording: the night buses leave about every half hour, and the metro starts at 06:15 on Sunday, not 05:55. A few more details to pin down.",
+"did": "Command: finish the second calculation of the main numbers"
+},
+"toolu_01642xfTdzEJPsNTeHwzEmRo": {
+"did": "Command: check tram 1, the night buses and the lines that save the 14 neighbourhoods"
+},
+"toolu_012WA3jSSwVpNHH8Xr28Je8L": {
+"did": "Command: read the page with sound again"
+},
+"toolu_015v2fQkuG4R9P33fGAoQ5Mj": {
+"did": "Command: check the walk to La Scala and the trips of lines 57, 54 and 42"
+},
+"toolu_01CtFCPSdT14gLYDBL7DaW7h": {
+"did": "Command: read the words written on chart 5"
+},
+"toolu_01TN1YEkWEuXHSsmcVYSca85": {
+"said": "The separate recalculation caught a real slip: on page 8 one trip is rounded up and the other down (47.8 shown as 48, but 75.8 shown as 75), and that tram leaves from La Scala, a slightly longer walk. I'm checking the numbers in the exercise files the same way before fixing everything together.",
+"did": "Command: check the numbers of Exercises 4 and 8"
+},
+"toolu_01QF1ZGj6j8akmBHrJtJAByB": {
+"did": "Command: check Exercise 5 against Istat's note and the scores of the European portal"
+},
+"toolu_01Mx6NiH6XLgBFUSM5yrdJeG": {
+"did": "Command: look at how this conversation is stored"
+},
+"toolu_013gJWowRN2n8LncGJJFBvJE": {
+"said": "Everything in the exercise files checks out, including the Istat figures against the original document. Now I'll make the corrections, starting with the first chart's notes, the alternative texts and the night-by-night evidence table.",
+"did": "Command: correct the notes of chart 1 and two alternative texts; save the table of the seven nights"
+},
+"toolu_01KBsMM3eqUY75ZWMz5uu72j": {
+"did": "Command: look at the changes"
+},
+"toolu_01H4t7hZAPRLX4PMPPQHQSAL": {
+"said": "The chart reads well. Now the report itself: I'm closing the open parts, fixing the slips, and adding the one thing the template asks for that was spread over several pages: how the raw files became this PDF, step by step.",
+"did": "Command: change the report: cover, page 2, new first page of section 4, rules, timeline, tests"
+},
+"toolu_01SWaucLPskbAiNG39B5EPuk": {
+"did": "Command: change the report: findings, chart texts, exercises, appendix"
+},
+"toolu_01GUQ6mssaWasc96BqUFSFo1": {
+"did": "Command: build the PDF and search for text that goes out of the page"
+},
+"toolu_01VY1DmR8JDFMtayeHg9BnzW": {
+"did": "Command: draw the seven steps as a tram line and build the PDF again"
+},
+"toolu_01QJuV2Mk4QymqMx1rmWr1A8": {
+"said": "The PDF now has 22 pages and no open parts. I'm writing the script that recalculates every printed number from the data and compares it with the PDF text, so any mistake left shows up now and not in front of the teacher.",
+"did": "Command: read the text of the PDF, page by page"
+},
+"toolu_01QxyabBpsMg6rxNqcU3ShpM": {
+"said": "Writing that list already exposed another one: the texts say \"ten other sets of rules\", but the table has the project's own rules plus nine others. I'm also checking whether 92% or 93% is the right rounding on page 5.",
+"did": "Command: search for «ten other sets of rules»; calculate the 92% exactly"
+},
+"toolu_01GRGpyaGTfjhPdFmpvcRacA": {
+"did": "Command: write `scripts/14_every_number.py`, which calculates every number again, and run it"
+},
+"toolu_01NpQB9psrTUfrNrV4RLwB5j": {
+"said": "Of 108 sentences, 107 match. The one alarm was my own test window, not the text: Tuesday's last 57 is still running at 01:40. I'll fix the window, then check what a screen reader receives from the PDF.",
+"did": "Command: correct the test; write `scripts/15_screen_reader.py`"
+},
+"toolu_01VbmJhgfLhWJoBPukhWoYEk": {
+"did": "Command: repair `scripts/15_screen_reader.py`"
+},
+"toolu_01BoRA5pHttd62pvQK7dRe4V": {
+"did": "Command: look at the tags of one page"
+},
+"toolu_01CmgVMVPoY87d828EP5PKgB": {
+"did": "Command: repair `scripts/15_screen_reader.py`"
+},
+"toolu_01FWhb6qZZodox88TYMYsscY": {
+"did": "Command: remove a picture tag without text from the report; read the tags again"
+},
+"toolu_01Rt5mD7EuKirSHNSfMhGofe": {
+"did": "Command: read the lines of the PDF in a better way"
+},
+"toolu_019XckndctgUYar1ouxPjG8V": {
+"did": "Command: update Exercises 1, 4, 6, 7 and 11 and the README; run all the checks again"
+},
+"toolu_01G1joxqjjgf7aap2CWMUXu3": {
+"did": "Command: read the list of numbers"
+},
+"toolu_014wkaN2i5RVKTFMswaXEu3W": {
+"did": "Command: look at how this conversation is stored"
+},
+"toolu_01YVwqzmgya9Top5Rf56jdrJ": {
+"said": "Numbers and exercise files are done. Next is the public chat export. The app now stores a long internal summary in this conversation, with private notes in it, so the export has to skip that explicitly."
+},
+"toolu_01LVztBwfHxJNbQaeTp3y4Vy": {
+"said": "One more slip, which only shows up when reading: on page 9, row 4 says the bar \"ends\" at 00:56 in charts 3 and 5, but in chart 5 the bar starts there. I'm fixing it and checking the phrase \"hundreds of lines\"."
+}
+}

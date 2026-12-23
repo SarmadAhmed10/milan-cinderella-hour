@@ -51,8 +51,8 @@ means <- city |>
 notes <- data.frame(
   minute = c(22 * 60 + 20, 26 * 60 + 47, 29 * 60 + 8), share = c(0.905, 0.345, 0.60),
   text = c("Until half past midnight, 98 residents\nin 100 are home within the hour",
-           "Each night line leaves the Duomo every half hour.\nMiss it and you wait: the city blinks.",
-           "Buses and trams\nof the new day, then\nthe metro at 05:55"))
+           "After two, each night line leaves the Duomo\nevery half hour. Miss it and you wait: the city blinks.",
+           "Buses and trams\nof the new day, then\nthe metro: 05:55, on\nSunday 06:15"))
 
 # accessibility: the two colours are equally bright, so the lines also differ in width and carry their names
 heartbeat <- ggplot(city, aes(minute, share)) +

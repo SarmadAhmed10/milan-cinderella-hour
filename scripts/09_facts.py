@@ -1,6 +1,7 @@
 """Step 9. Every number written in the report, computed once and stored in data/processed/facts.json.
 
-The report (step 10) reads this file: no number of the text is typed by hand.
+The report (step 11) reads this file. Step 14 calculates every number of the report a second time,
+with other code, and compares.
 """
 import json
 

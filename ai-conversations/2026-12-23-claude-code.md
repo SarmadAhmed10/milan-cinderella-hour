@@ -622,4 +622,282 @@ Fixed and verified: all eight drawings now carry their alternative text, with no
 - Command: Push the corrected report and confirm that the online copy matches
 - Used the tool SendUserFile
 
+**Claude:**
+
+Your draft is finished, but I haven't sent it: you asked to see the PDF first, and I need three things from you. (The course calls it a "draft", not a proposal.)
+
+**The project: "Milan's Cinderella hour"**, 21 pages and six charts. It asks until what time you can leave the Duomo and still be home within an hour.
+- **Tuesday:** 38 of Milan's 88 neighbourhoods "go dark", meaning most residents there can't get home within the hour.
+- **Saturday:** the night buses save 14 of those 38.
+- **Quarto Oggiaro:** leave at 00:56 and 99% of residents would be home in time. Leave at 00:57 and it's 0%.
+- **Bicocca:** your own campus area goes dark too.
+
+I can't promise the teacher has never seen anything like it, but one web search found nothing similar for Milan. The tram times I compared with ATM's website matched 40 out of 40. All 4 mandatory exercises and 5 optional ones are written.
+
+**What I need before sending**
+1. **Read the PDF.** You can be called to an oral exam without AI, so I wrote you a private question sheet, `ORAL-PREP.md`.
+2. **Read the [AI rules page](https://elearning.unimib.it/mod/page/view.php?id=1722584)** (about 5 minutes). Exercise 1 says you have read it, so I only tick those boxes when you confirm.
+3. **Write one sentence on why you chose this idea**, for page 2.
+
+**Good to know**
+- The [repository](https://github.com/SarmadAhmed10/milan-cinderella-hour) and the [page with sound](https://sarmadahmed10.github.io/milan-cinderella-hour/) are already public. They include this chat with your messages word for word, but not your student ID or email.
+- Three things can wait for the final version, and the PDF marks them "To finish": a photo of hand sketches, a screen reader test, and your own check of the texts.
+- You can replace the file until the feedback arrives, but dropping out after sending may lower your grade.
+- Booking for 22 January opens today on Segreterie Online. That is separate from the draft, and you need to do it yourself.
+
+The PDF for the teacher is `private/Ahmed_Data-Visualization_DRAFT.pdf`:
+
+```bash
+open -R "private/Ahmed_Data-Visualization_DRAFT.pdf"
+```
+
+The question sheet:
+
+```bash
+open -R "~/projects/unimib-exams-winter-2027/courses/05-data-visualization/ORAL-PREP.md"
+```
+
+Reply "Rules read, send it" with your sentence, or "Change something" and tell me what.
+
+May I send this draft to the teacher on e-learning?
+
+<a id="check"></a>
+
+# Second round: the draft against the rules, every number again
+
+## Sarmad · 04:48 UTC
+
+complete it properly read rules then give me to read then i will submit myself let me know what to submit too check submittion properly
+
+**Claude:**
+
+You'll submit it yourself, so I won't touch the upload. I'll check the course again for new rules, read the template and the teacher's example line by line, finish every open part, and check the submission page itself.
+
+- Browser: opened https://elearning.unimib.it/course/view.php?id=68433
+- Browser: opened https://elearning.unimib.it/mod/forum/view.php?id=1621220
+
+**Claude:**
+
+Nothing new since 20 December, and Exercises 2 and 3 are still "coming soon". Now the announcements about the draft, and the teacher's template file itself, slide by slide.
+
+- Browser: opened https://elearning.unimib.it/mod/forum/discuss.php?d=338204; opened https://elearning.unimib.it/mod/forum/discuss.php?d=338311; opened https://elearning.unimib.it/mod/forum/discuss.php?d=335541; opened https://elearning.unimib.it/mod/forum/discuss.php?d=338202
+- Browser: opened https://elearning.unimib.it/course/section.php?id=367892
+- Browser: read the text of the teacher's template, slide by slide
+- Browser: read the rest of the template; listed the teacher's example files
+- Browser: opened the teacher's complete example
+- Browser: the same
+- Browser: the same
+- Browser: the same
+- Browser: read the teacher's complete example, 21 pages
+- Browser: the same, second half
+
+**Claude:**
+
+I've read the template and the teacher's full example. Next I'll compare your draft with them, line by line.
+
+- Command: look at the state of the project folder
+- Looked at the file `scripts/11_report.py`
+- Browser: opened https://elearning.unimib.it/mod/page/view.php?id=1718951; opened https://elearning.unimib.it/mod/page/view.php?id=1722584
+
+**Claude:**
+
+The rules match what I built on. Next I'll read every exercise's instructions again, plus the FAQ and the submission page, to compare each requirement with your files.
+
+- Browser: opened https://elearning.unimib.it/mod/page/view.php?id=1722588; opened https://elearning.unimib.it/mod/page/view.php?id=1722589; opened https://elearning.unimib.it/mod/page/view.php?id=1727294
+- Browser: opened https://elearning.unimib.it/mod/page/view.php?id=1731165; opened https://elearning.unimib.it/mod/page/view.php?id=1731170; opened https://elearning.unimib.it/mod/page/view.php?id=1731149
+- Command: read the evidence of Exercises 1 and 7 again
+- Command: read the evidence of Exercises 4 and 11 again
+
+**Claude:**
+
+Good news: the two things I'd left open, the photo of sketches and the screen reader test, aren't on the teacher's list of required parts. Now the optional exercises, the FAQ and the submission page.
+
+- Browser: opened https://elearning.unimib.it/mod/page/view.php?id=1727295; opened https://elearning.unimib.it/mod/page/view.php?id=1728372; opened https://elearning.unimib.it/mod/page/view.php?id=1731166; opened https://elearning.unimib.it/mod/page/view.php?id=1731167; opened https://elearning.unimib.it/mod/page/view.php?id=1731168
+- Browser: opened https://elearning.unimib.it/mod/assign/view.php?id=1730850; opened https://elearning.unimib.it/mod/url/view.php?id=1730843
+- Command: read the evidence of Exercises 5, 6, 8, 9 and 10 again
+
+**Claude:**
+
+Every part the exercises ask for is there, apart from the confirmation boxes in Exercise 1. Next I'll look at the submission page and its upload form (I won't upload or save anything), and read the teacher's filled-in examples.
+
+- Browser: opened https://elearning.unimib.it/mod/assign/view.php?id=1730850
+- Browser: looked at the page
+- Browser: looked at the submission page
+- Browser: opened https://elearning.unimib.it/mod/assign/view.php?id=1730850&action=editsubmission
+
+**Claude:**
+
+The form takes exactly one PDF up to 20 MB, with no text box and no declaration to tick. I've left it without saving anything. Now the teacher's filled-in examples for the mandatory exercises and the AI appendix.
+
+- Browser: read the teacher's example of Exercise 1
+- Browser: read the teacher's examples of the AI appendix and of Exercise 7
+- Browser: read the teacher's examples of Exercises 11 and 4
+
+**Claude:**
+
+The submission form and the examples match what I planned. The last piece to check before editing is the public chat export. It has to include today's new messages without leaking anything private, so I'm reading that script and looking at how the pages look now.
+
+- Command: read the export script and search for open points
+- Command: turn every page of the PDF into a picture, to look at it
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+The design holds up well. Before editing, I'm checking a few claims against the data tables again, and reading the pipeline scripts so the method page I'm adding is accurate.
+
+- Command: check Porta Romana, Quarto Oggiaro and Bicocca in the table
+- Command: read the scripts that download and clean the data
+- Command: read the scripts that calculate trips, tables and numbers
+
+**Claude:**
+
+Reading my own scripts this closely paid off. The PDF says every number is read from one file, but some are typed by hand, and one is wrong: Exercise 11 changed four charts, not three. I'll recompute every number in the text from the data tables, so I'm reading the remaining scripts first.
+
+- Command: read the definitions, the trip planner and the reader of the timetables
+- Command: read the checks, the alternative texts and the counts of the merges
+- Command: read the scripts of the charts and the file with the numbers
+
+**Claude:**
+
+I found three more slips in the texts: a rule that sounds stricter than what the program does, "the west between 00:34 and 00:41" (it starts at 00:36), and the count of changed charts. I'm recomputing everything from the raw tables with separate code, including which neighbourhoods go dark on each of the seven nights.
+
+- Command: calculate the main numbers again with separate code
+- Command: find which neighbourhoods go dark on each of the seven nights
+- Command: check the metro times, the night lines and two example trips
+
+**Claude:**
+
+Most claims hold, including the exact sets of neighbourhoods for all seven nights. Two notes on the first chart need more precise wording: the night buses leave about every half hour, and the metro starts at 06:15 on Sunday, not 05:55. A few more details to pin down.
+
+- Command: finish the second calculation of the main numbers
+- Command: check tram 1, the night buses and the lines that save the 14 neighbourhoods
+- Command: read the page with sound again
+- Command: check the walk to La Scala and the trips of lines 57, 54 and 42
+- Command: read the words written on chart 5
+
+**Claude:**
+
+The separate recalculation caught a real slip: on page 8 one trip is rounded up and the other down (47.8 shown as 48, but 75.8 shown as 75), and that tram leaves from La Scala, a slightly longer walk. I'm checking the numbers in the exercise files the same way before fixing everything together.
+
+- Command: check the numbers of Exercises 4 and 8
+- Command: check Exercise 5 against Istat's note and the scores of the European portal
+- Command: look at how this conversation is stored
+
+**Claude:**
+
+Everything in the exercise files checks out, including the Istat figures against the original document. Now I'll make the corrections, starting with the first chart's notes, the alternative texts and the night-by-night evidence table.
+
+- Command: correct the notes of chart 1 and two alternative texts; save the table of the seven nights
+- Looked at the file `charts/heartbeat.png`
+- Command: look at the changes
+
+**Claude:**
+
+The chart reads well. Now the report itself: I'm closing the open parts, fixing the slips, and adding the one thing the template asks for that was spread over several pages: how the raw files became this PDF, step by step.
+
+- Command: change the report: cover, page 2, new first page of section 4, rules, timeline, tests
+- Command: change the report: findings, chart texts, exercises, appendix
+- Command: build the PDF and search for text that goes out of the page
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Command: draw the seven steps as a tram line and build the PDF again
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+The PDF now has 22 pages and no open parts. I'm writing the script that recalculates every printed number from the data and compares it with the PDF text, so any mistake left shows up now and not in front of the teacher.
+
+- Command: read the text of the PDF, page by page
+
+**Claude:**
+
+Writing that list already exposed another one: the texts say "ten other sets of rules", but the table has the project's own rules plus nine others. I'm also checking whether 92% or 93% is the right rounding on page 5.
+
+- Command: search for «ten other sets of rules»; calculate the 92% exactly
+
+**Claude:**
+
+92% is right. Fixing "ten" to "nine", then writing the checking script.
+
+- Command: write `scripts/14_every_number.py`, which calculates every number again, and run it
+
+**Claude:**
+
+Of 108 sentences, 107 match. The one alarm was my own test window, not the text: Tuesday's last 57 is still running at 01:40. I'll fix the window, then check what a screen reader receives from the PDF.
+
+- Command: correct the test; write `scripts/15_screen_reader.py`
+
+**Claude:**
+
+All 111 sentences are now recalculated and match the PDF, with no problems left. The screen reader script crashed because Python released the pages too early, so I'm fixing that.
+
+- Command: repair `scripts/15_screen_reader.py`
+- Command: look at the tags of one page
+- Command: repair `scripts/15_screen_reader.py`
+
+**Claude:**
+
+Good thing I tested. My first version misread some tags, but it also showed that the charts sit inside an extra picture tag without a description, which accessibility checkers flag. I'm fixing both.
+
+- Command: remove a picture tag without text from the report; read the tags again
+- Command: read the lines of the PDF in a better way
+
+**Claude:**
+
+The PDF now reads in a sensible order for a screen reader, and all 8 pictures have a description. Next, the exercise files, the README and your private oral notes.
+
+- Command: update Exercises 1, 4, 6, 7 and 11 and the README; run all the checks again
+- Command: read the list of numbers
+- Command: look at how this conversation is stored
+
+**Claude:**
+
+Numbers and exercise files are done. Next is the public chat export. The app now stores a long internal summary in this conversation, with private notes in it, so the export has to skip that explicitly.
+
+- Command: Extend the public chat export with the second round
+
+**Claude:**
+
+The export now covers both rounds and leaves out the private summary. Next come a privacy scan of everything that will be public, the overflow check, and a close look at the changed pages.
+
+- Command: Scan public files for private data and check page layout
+- Command: Fix two bookmark titles, rebuild and recheck numbers
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+Both pages look right. The recount found four mistakes in total, so I'm correcting that row too, then updating your private notes.
+
+- Command: Correct the count of mistakes and read the progress notes
+- Command: Update private notes, rebuild the PDF, rerun checks and export
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+One more slip, which only shows up when reading: on page 9, row 4 says the bar "ends" at 00:56 in charts 3 and 5, but in chart 5 the bar starts there. I'm fixing it and checking the phrase "hundreds of lines".
+
+- Command: Correct page 9 and reread pages 3 to 6
+- Command: Reread the remaining texts of the report and Exercise 1
+
+**Claude:**
+
+Everything reads correctly. One improvement: the finding titles should be real headings, so they also appear in the PDF's bookmarks. Then a final rebuild with all checks.
+
+- Command: Rebuild the final PDF and run every check on it
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+- Command: Complete the chat export and scan the files to publish
+
 *The conversation goes on after this export. A new export will be added with the final version.*

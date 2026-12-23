@@ -53,6 +53,8 @@ The counts are written by the script itself in [`cleaning_counts.csv`](../data/p
 | Residents of the neighbourhood Duomo | 26,269 | 16,231 (the city register says 16,650) |
 | Residents in the analysis | 1,371,499 | 1,361,461 |
 
+**Where the files are.** Before: [`data/raw`](../data/raw), untouched. After: [`rides_tue.csv.gz`](../data/processed/rides_tue.csv.gz), [`rides_sat.csv.gz`](../data/processed/rides_sat.csv.gz), [`stops.csv`](../data/processed/stops.csv) and [`homes.csv`](../data/processed/homes.csv). Every step can be repeated from the raw files with one command, so I keep no copies of the versions in between.
+
 The first three rows are the reason why cleaning mattered: with one date only, the data "prove" that nine residents in ten cannot get home. The number comes from [`checks_c_all_nights.csv`](../data/processed/checks_c_all_nights.csv).
 
 **How I found problem 6.** I compared the census with the register of the city, neighbourhood by neighbourhood ([`checks_f_census_register.csv`](../data/processed/checks_f_census_register.csv)). They agree well (correlation 0.998, typical difference 3.2%), but in a first version the Duomo had about half more residents in the census than in the register. One block had thousands of residents, no homes and the code 8888888. Istat explains the code: these are fictitious blocks where people without a home or a fixed address are placed, drawn next to the town hall ([Istat, description of the data](https://www.istat.it/wp-content/uploads/2024/07/Descrizione-dei-dati-Basi-territoriali.pdf), [note on the 2023 data](https://www.istat.it/wp-content/uploads/2026/03/Nota-Informativa-sezioni-censimento-2023.pdf)). I set them aside because the data do not say where they sleep, not because they do not count.

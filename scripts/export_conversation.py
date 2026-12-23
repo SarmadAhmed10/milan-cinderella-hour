@@ -7,6 +7,9 @@ action of Claude (what it did). Left out: the output of the actions, because it 
 this repository or holds personal data; the notes that the app adds by itself; my e-mail and student number.
 The app did not save all the short progress notes of Claude in its file. The missing ones were copied from the
 conversation into ai-conversations/progress-notes.json and are put back before the action that followed them.
+For the second round the file second-round-notes.json does the same, and says in words what each command did.
+Also left out: the summaries that the app writes for itself when a conversation gets long (they repeat it, and hold
+notes on my other work). The app writes some lines twice: each one is exported once.
 """
 import json
 import pathlib
@@ -18,7 +21,8 @@ OUT = ROOT / "ai-conversations" / "2026-12-23-claude-code.md"
 PARTS = [("find", "Find: ideas, open data, licences", ""), ("data", "Find: the data that Claude read", "Create the project folder and download"),
          ("clean", "Clean", "scripts/02_clean.py"), ("analyze", "Analyze: trip planner, definitions, checks", "scripts/router.py"),
          ("charts", "Visualize: the charts", "Get the free accessible typeface"), ("write", "Present: numbers, page with sound, exercises, report", "Compute every number of the report"),
-         ("access", "Visualize: accessibility", "Count the merges, measure contrast")]
+         ("access", "Visualize: accessibility", "Count the merges, measure contrast"),
+         ("check", "Second round: the draft against the rules, every number again", "complete it properly")]
 IDENTITY = ROOT / "private" / "identity.json"              # only on my computer, not in the repository
 NUMBER = json.loads(IDENTITY.read_text())["student_id"] if IDENTITY.exists() else ""
 SKIP = {"ToolSearch", "Skill", "MarkChapter", "mcp__ccd_turn__update_plan", "mcp__ccd_turn__wrap_up", "mcp__claude-in-chrome__tabs_close_mcp", "ReadNotifications"}
@@ -68,6 +72,7 @@ out = ["# Conversation with Claude Code, 23 December 2026", "",
        "*Before this: on 21 December the same conversation was opened to help me with this course. It only listed the deadlines and the rules; nothing of the project was decided.*", ""]
 todo, started, actions = list(PARTS), False, []
 notes = json.loads((OUT.parent / "progress-notes.json").read_text(encoding="utf-8"))
+later, seen = json.loads((OUT.parent / "second-round-notes.json").read_text(encoding="utf-8")), set()
 
 
 def flush():
@@ -78,18 +83,28 @@ def flush():
 
 for d in rows:
     kind, message = d.get("type"), d.get("message") or {}
-    if kind not in ("user", "assistant") or d.get("isMeta") or d.get("isSidechain") or not isinstance(message, dict):
+    if kind not in ("user", "assistant") or d.get("isMeta") or d.get("isSidechain") or d.get("isCompactSummary") or d.get("isVisibleInTranscriptOnly") or not isinstance(message, dict):
         continue
     if d.get("timestamp", "") < "2026-12-23T02:00":
         continue
     content = message.get("content")
     blocks = [{"type": "text", "text": content}] if isinstance(content, str) else content or []
     for b in blocks:
+        once = b.get("id") or (kind, message.get("id") or d.get("timestamp"), b.get("text"))
+        if b.get("type") in ("text", "tool_use"):
+            if once in seen:
+                continue
+            seen.add(once)
         if b.get("type") == "text":
             text = clean(b["text"])
             if not text or text == "Tool loaded.":
                 continue
             flush()
+            for k, (anchor, title, mark) in enumerate(todo):
+                if kind == "user" and mark and mark in text:
+                    out += [f'<a id="{anchor}"></a>', "", f"# {title}", ""]
+                    del todo[k]
+                    break
             if kind == "user" and not started:
                 started = True
                 out += [f'<a id="{todo[0][0]}"></a>', "", f"# {todo.pop(0)[1]}", ""]
@@ -103,7 +118,11 @@ for d in rows:
                     chosen = re.search(re.escape('"' + q["question"] + '"="') + r"(.*?)\"(?:,|\.|$)", answer, re.S)
                     out += [f"**Claude asks:** {q['question']}", ""] + [f"- {o['label']}: {o['description']}" for o in q["options"]] + ["", f"**I answer:** {chosen.group(1) if chosen else '(see below)'}", ""]
                 continue
-            line = clean(action(b["name"], given))
+            extra = later.get(b["id"], {})
+            line = clean(extra.get("did") or action(b["name"], given))
+            if extra.get("said"):
+                flush()
+                out += ["**Claude:**", "", extra["said"], ""]
             for k, (anchor, title, mark) in enumerate(todo):
                 if mark and mark in line:
                     flush()

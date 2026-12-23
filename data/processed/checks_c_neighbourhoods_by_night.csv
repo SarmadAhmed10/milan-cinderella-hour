@@ -1,0 +1,88 @@
+nil_id,neighbourhood,residents,Sunday,Monday,Tuesday,Wednesday,Thursday,Friday,Saturday
+1,Duomo,16231,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+2,Brera,17807,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+3,Giardini P.ta Venezia,46,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+4,Guastalla,15735,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+5,Porta Vigentina,13842,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+6,Porta Ticinese,19512,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+7,Magenta,17707,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+9,Porta Garibaldi,6277,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+10,Stazione Centrale,17042,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+11,Isola,22381,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+12,Maciachini,24852,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+13,Greco,15720,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+14,Niguarda,35423,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+15,Bicocca,8682,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+16,Gorla,28896,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+17,Adriano,17267,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+18,Cimiano,19261,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+19,Padova - Crescenzago,34852,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+20,Loreto - NoLo,40192,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+21,Buenos Aires,61913,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+22,Città Studi,35792,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+23,Lambrate - Ortica,12228,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+24,Parco Forlanini,2238,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+25,Corsica,19552,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+26,XXII Marzo,32255,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+27,Porta Romana,17053,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+28,Calvairate,22926,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+29,Ortomercato,3742,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+30,Taliedo - Forlanini,19192,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+31,Ponte Lambro,4718,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+32,Triulzo Superiore,1248,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+33,Rogoredo,11443,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+34,Chiaravalle,1053,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+35,Corvetto,34369,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+36,Scalo Romana,11079,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+37,Morivione,7634,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+38,Vigentino,15769,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+39,Quintosole,893,out of reach,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+40,Ronchetto delle Rane,721,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+41,Gratosoglio,18387,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+42,Chiesa Rossa,29104,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+43,Tibaldi,11444,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+44,Conchetta,18030,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+45,San Cristoforo,13211,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+46,Barona,16408,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+47,Cantalupa,529,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+48,Ronchetto sul Naviglio,14393,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+49,Giambellino,30515,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+50,Porta Genova,15693,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+51,Porta Magenta,26748,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+52,Bande Nere,43083,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+53,Lorenteggio,14756,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+54,Muggiano,3014,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+55,Baggio,28727,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+56,Forze Armate,22896,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+57,San Siro,25083,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+58,De Angeli,21362,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+59,Tre Torri,2384,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+60,Stadio,12671,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+61,Quarto Cagnino,9724,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+62,Quinto Romano,4645,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+63,Figino,2485,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+64,Trenno,4080,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+65,Gallaratese,31336,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+66,QT8,3941,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+67,Portello,8884,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+68,Pagano,17640,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+69,Sarpi,31498,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+70,Ghisolfa,18201,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+71,Villapizzone,39284,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+72,Certosa - Musocco,9279,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+73,Cascina Merlata,951,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach
+74,Roserio,237,out of reach,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+75,Stephenson,159,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+76,Quarto Oggiaro,30753,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+77,Bovisa,13263,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+78,Farini,3563,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+79,Dergano,21334,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+80,Affori,24298,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+81,Bovisasca,7261,goes dark,goes dark,goes dark,goes dark,goes dark,stays on,stays on
+82,Comasina,8942,stays on,stays on,stays on,stays on,stays on,stays on,stays on
+83,Bruzzano,12292,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+84,Parco Nord,95,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+85,Parco delle Abbazie,307,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark
+86,Parco dei Navigli,332,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach
+87,Assiano,220,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach,out of reach
+88,Bosco in Città,476,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark,goes dark

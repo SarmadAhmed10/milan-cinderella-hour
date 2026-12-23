@@ -6,7 +6,7 @@ One block for each chart of the project work.
 
 **For all the charts.** The typeface is Atkinson Hyperlegible, made by the Braille Institute for people with low vision. No chart uses red against green. In the PDF every chart has its alternative text; the long descriptions below are for everybody, and each chart page links here.
 
-☐ *Still to do before the final version: I read the PDF with VoiceOver, the screen reader of my Mac.*
+**The PDF, as a screen reader gets it.** The script [`15_screen_reader.py`](../scripts/15_screen_reader.py) reads the tags of the PDF in their order, as a screen reader does. The language is set, the sections are headings, the order follows the page, and all 8 pictures have an alternative text ([the result, page by page](ex11-accessibility/what-a-screen-reader-gets.md)). One thing was fixed: each chart sat inside a second picture tag without a text. This is a check of the file: I have not listened to it with a screen reader.
 
 ## Chart 1 · At half past midnight almost everyone can get home. Then the city starts to blink.
 
@@ -29,7 +29,7 @@ One block for each chart of the project work.
 
 **Alternative text.** Line chart: share of Milan's residents who would be home within an hour, for every minute of departure from Piazza del Duomo between 22:00 and 06:00, on a Tuesday and on a Saturday night. The long description follows.
 
-**Long description.** Both lines stay close to 99% until 00:30. After the last metro leaves the Duomo at 00:39 they fall and begin to go up and down every half hour, when the night buses leave. Between 02:00 and 02:59 the mean is 58% on Tuesday, a thick line, and 70% on Saturday, a thin line above it. The lowest points are 46% on Tuesday at 02:30 and 57% on Saturday at 02:31. From about 04:30 both lines climb again; after 05:00 Tuesday is above Saturday. At 06:00 both are at 99%.
+**Long description.** Both lines stay close to 99% until 00:30. After the last metro leaves the Duomo at 00:39 they fall. After two they go up and down every half hour, when the night buses leave. Between 02:00 and 02:59 the mean is 58% on Tuesday, a thick line, and 70% on Saturday, a thin line above it. The lowest points are 46% on Tuesday at 02:30 and 57% on Saturday at 02:31. From about 04:30 both lines climb again; after 05:00 Tuesday is above Saturday. At 06:00 both are at 99%.
 
 **After the check.** **Changed.** Saturday is now thinner (0.5) and Tuesday thicker (1.25), and each line carries its name. **Not changed:** the grid lines are weak on purpose, because the values are also written on the axis and in the text.
 
@@ -100,7 +100,7 @@ One block for each chart of the project work.
 
 **Alternative text.** Bubble chart on a time axis from 00:10 to 02:20: the Cinderella hour of 37 neighbourhoods on a Tuesday night. The size of a bubble is the number of residents. Full bubbles are dark on both nights, rings are saved on Saturday. The long description follows.
 
-**Long description.** The first is Chiaravalle at 00:13. A group of small neighbourhoods in the west follows between 00:34 and 00:41: Muggiano, Figino, Quinto Romano, Trenno, Quarto Cagnino. Quarto Oggiaro, a large ring with 31,000 residents, is at 00:56. The largest group is between 01:11 and 01:48, with Bicocca at 01:12 and the two largest rings, Villapizzone and Niguarda, at 01:26 and 01:27. The last three are at 02:15: Baggio, Forze Armate and Lorenteggio. Roserio, with 237 residents, turns dark at 20:32 and is not on the axis.
+**Long description.** The first is Chiaravalle at 00:13. A group in the west follows between 00:36 and 00:41: Muggiano, Figino, Quinto Romano, Trenno, Quarto Cagnino. Quarto Oggiaro, a large ring with 31,000 residents, is at 00:56. The largest group is between 01:11 and 01:48, with Bicocca at 01:12 and the two largest rings, Villapizzone and Niguarda, at 01:26 and 01:27. The last three are at 02:15: Baggio, Forze Armate and Lorenteggio. Roserio, with 237 residents, turns dark at 20:32 and is not on the axis.
 
 **After the check.** **Changed.** In the RAWGraphs export the two groups differed only by colour. Now they also differ by shape: full bubble or ring.
 

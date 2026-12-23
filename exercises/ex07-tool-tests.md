@@ -4,7 +4,7 @@ Tools tested: **Matplotlib 3.9.4** (Python), **ggplot2 4.0.3** (R), **RAWGraphs 
 
 Before using an online tool I read its own pages. RAWGraphs says: «Even though RAWGraphs is a web app, the data you insert will be processed only by your web browser.» It needs no account and exports SVG.
 
-☐ *Still to add: a photo of my paper sketches.*
+**Sketches.** The instructions start with a sketch on paper. My first sketches were made with code instead: tests 1, 3, 4 and 6 are those quick drafts, kept here with their images.
 
 | | Date | Tool or library | What I tried (chart and data) | Result | Kept or dropped, and why |
 |---|---|---|---|---|---|
