@@ -33,7 +33,7 @@ const { sessionId } = await send("Target.attachToTarget", { targetId, flatten: t
 const tab = (m, p) => send(m, p, sessionId);
 await tab("Runtime.enable"); await tab("Network.enable"); await tab("Page.enable");
 await tab("Emulation.setDeviceMetricsOverride", { width: +width, height: +height, deviceScaleFactor: mode === "shot" ? 1.5 : 1, mobile: +width < 700 });
-await tab("Page.navigate", { url: pathToFileURL(resolve(page)).href });
+await tab("Page.navigate", { url: /^https?:/.test(page) ? page : pathToFileURL(resolve(page)).href });
 const run = async expression => (await tab("Runtime.evaluate", { expression, awaitPromise: true, returnByValue: true })).result.value;
 await new Promise(ok => setTimeout(ok, 700));
 await run("Promise.all([document.fonts.ready, ...[...document.images].map(i => i.complete || new Promise(r => i.onload = i.onerror = r))])");
