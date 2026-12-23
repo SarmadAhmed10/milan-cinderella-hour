@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="470" viewBox="0 0 1210 470">
+<rect width="1210" height="470" fill="#0f1631"/>
+<line x1="50.0" x2="50.0" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="50.0" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">00:10</text>
+<line x1="133.8" x2="133.8" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="133.8" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">00:20</text>
+<line x1="217.7" x2="217.7" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="1"/>
+<text x="217.7" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="13.5" fill="#f6f2e7">00:30</text>
+<line x1="301.5" x2="301.5" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="301.5" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">00:40</text>
+<line x1="385.4" x2="385.4" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="385.4" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">00:50</text>
+<line x1="469.2" x2="469.2" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="1"/>
+<text x="469.2" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="13.5" fill="#f6f2e7">01:00</text>
+<line x1="553.1" x2="553.1" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="553.1" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">01:10</text>
+<line x1="636.9" x2="636.9" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="636.9" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">01:20</text>
+<line x1="720.8" x2="720.8" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="1"/>
+<text x="720.8" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="13.5" fill="#f6f2e7">01:30</text>
+<line x1="804.6" x2="804.6" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="804.6" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">01:40</text>
+<line x1="888.5" x2="888.5" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="888.5" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">01:50</text>
+<line x1="972.3" x2="972.3" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="1"/>
+<text x="972.3" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="13.5" fill="#f6f2e7">02:00</text>
+<line x1="1056.2" x2="1056.2" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="1056.2" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">02:10</text>
+<line x1="1140.0" x2="1140.0" y1="24.0" y2="420.0" stroke="#39436f" stroke-width="0.4"/>
+<text x="1140.0" y="440.0" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="11.5" fill="#b9c1de">02:20</text>
+<circle cx="75.2" cy="215.0" r="4.97" fill="#f0762b"/>
+<circle cx="159.0" cy="194.1" r="3.35" fill="#f0762b"/>
+<circle cx="175.8" cy="226.3" r="8.91" fill="#f0762b"/>
+<circle cx="251.2" cy="211.8" r="4.69" fill="#f0762b"/>
+<circle cx="268.0" cy="184.0" r="3.81" fill="#f0762b"/>
+<circle cx="268.0" cy="285.1" r="6.86" fill="#f0762b"/>
+<circle cx="268.0" cy="245.4" r="8.85" fill="#f0762b"/>
+<circle cx="268.0" cy="148.8" r="7.41" fill="#f0762b"/>
+<circle cx="309.9" cy="184.4" r="8.39" fill="#f0762b"/>
+<circle cx="309.9" cy="229.0" r="12.17" fill="#f0762b"/>
+<circle cx="385.4" cy="215.0" r="3.94" fill="#f0762b"/>
+<circle cx="435.7" cy="196.9" r="18.82" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="435.7" cy="252.1" r="9.01" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="561.5" cy="279.9" r="2.50" fill="#f0762b"/>
+<circle cx="561.5" cy="194.4" r="13.50" fill="#f0762b"/>
+<circle cx="569.8" cy="242.7" r="11.58" fill="#f0762b"/>
+<circle cx="595.0" cy="165.8" r="4.89" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="628.5" cy="205.2" r="11.77" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="628.5" cy="265.5" r="15.73" fill="#f0762b"/>
+<circle cx="687.2" cy="142.6" r="2.81" fill="#f0762b"/>
+<circle cx="687.2" cy="51.4" r="11.92" fill="#f0762b"/>
+<circle cx="687.2" cy="243.5" r="21.30" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="687.2" cy="182.8" r="13.68" fill="#f0762b"/>
+<circle cx="695.6" cy="372.3" r="14.49" fill="#f0762b"/>
+<circle cx="695.6" cy="311.9" r="20.21" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="695.6" cy="101.7" r="13.38" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="737.5" cy="207.1" r="13.40" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="737.5" cy="74.5" r="9.24" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="737.5" cy="155.1" r="12.89" fill="#f0762b"/>
+<circle cx="745.9" cy="267.7" r="14.81" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="821.4" cy="192.4" r="15.37" fill="#f0762b"/>
+<circle cx="821.4" cy="251.5" r="14.49" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="821.4" cy="148.6" r="3.01" fill="#0f1631" stroke="#5a9cf2" stroke-width="2.70"/>
+<circle cx="871.7" cy="221.1" r="16.89" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="1098.1" cy="270.1" r="19.88" fill="#f0762b"/>
+<circle cx="1098.1" cy="211.6" r="12.95" fill="#0f1631" stroke="#5a9cf2" stroke-width="3.40"/>
+<circle cx="1098.1" cy="155.0" r="17.90" fill="#f0762b"/>
+<text x="65.2" y="219.4" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Chiaravalle</text>
+<text x="150.7" y="198.5" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Parco delle Abbazie</text>
+<text x="161.9" y="230.7" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Ponte Lambro</text>
+<text x="241.5" y="216.2" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Quintosole</text>
+<text x="259.2" y="188.4" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Bosco in Città</text>
+<text x="256.1" y="289.5" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Figino</text>
+<text x="254.1" y="249.8" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Quinto Romano</text>
+<text x="255.6" y="153.2" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Muggiano</text>
+<text x="323.3" y="188.8" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Trenno</text>
+<text x="327.1" y="233.4" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Quarto Cagnino</text>
+<text x="376.4" y="219.4" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Cantalupa</text>
+<text x="435.7" y="170.4" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Quarto Oggiaro</text>
+<text x="451.4" y="256.5" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Bovisasca</text>
+<text x="554.0" y="284.3" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Parco Nord</text>
+<text x="543.0" y="198.8" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Bruzzano</text>
+<text x="553.3" y="247.1" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Bicocca</text>
+<text x="583.4" y="170.2" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Parco Forlanini</text>
+<text x="647.0" y="209.6" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Lambrate</text>
+<text x="607.8" y="269.9" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Adriano</text>
+<text x="679.4" y="147.0" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Stephenson</text>
+<text x="670.3" y="55.8" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Certosa - Musocco</text>
+<text x="687.2" y="282.5" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Villapizzone</text>
+<text x="668.5" y="187.2" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Stadio</text>
+<text x="676.1" y="376.7" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Ronchetto sul Naviglio</text>
+<text x="668.7" y="316.3" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Niguarda</text>
+<text x="675.5" y="106.1" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Greco</text>
+<text x="743.5" y="236.1" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Vigentino</text>
+<text x="753.5" y="78.9" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Morivione</text>
+<text x="737.5" y="136.2" text-anchor="middle" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Scalo Romana</text>
+<text x="767.9" y="281.7" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Taliedo - Forlanini</text>
+<text x="841.8" y="196.8" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Barona</text>
+<text x="842.6" y="255.9" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Gratosoglio</text>
+<text x="830.7" y="153.0" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Ronchetto delle Rane</text>
+<text x="895.3" y="225.5" text-anchor="start" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Maciachini</text>
+<text x="1073.2" y="274.5" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Baggio</text>
+<text x="1078.4" y="216.0" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Lorenteggio</text>
+<text x="1075.2" y="159.4" text-anchor="end" font-family="Atkinson Hyperlegible Next" font-size="13" fill="#f6f2e7">Forze Armate</text>
+</svg>

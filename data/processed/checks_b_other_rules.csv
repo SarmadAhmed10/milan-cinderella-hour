@@ -1,0 +1,21 @@
+rule,night,neighbourhoods_dark,residents_dark,home_within_hour_02h
+as in the project,tue,38,0.339,0.58
+as in the project,sat,24,0.183,0.704
+limit 45 minutes,tue,36,0.404,0.344
+limit 45 minutes,sat,26,0.291,0.433
+limit 75 minutes,tue,36,0.304,0.673
+limit 75 minutes,sat,21,0.139,0.826
+walks up to 8 minutes,tue,44,0.418,0.516
+walks up to 8 minutes,sat,29,0.264,0.641
+walks up to 15 minutes,tue,25,0.184,0.711
+walks up to 15 minutes,sat,10,0.037,0.83
+1 minute before each ride,tue,36,0.312,0.614
+1 minute before each ride,sat,18,0.134,0.762
+5 minutes before each ride,tue,38,0.341,0.551
+5 minutes before each ride,sat,24,0.182,0.69
+without neighbourhood buses (BdQ),tue,38,0.34,0.58
+without neighbourhood buses (BdQ),sat,24,0.184,0.704
+without trains,tue,38,0.339,0.58
+without trains,sat,24,0.183,0.704
+ON when 2 residents in 3 are home,tue,44,0.339,0.58
+ON when 2 residents in 3 are home,sat,27,0.183,0.704

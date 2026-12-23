@@ -1,0 +1,9 @@
+night,service_days,neighbourhoods_dark,residents_dark,home_within_hour_02h
+Sunday,evening and next morning,36,0.339,0.585
+Monday,evening and next morning,38,0.339,0.58
+Tuesday,evening and next morning,38,0.339,0.58
+Wednesday,evening and next morning,38,0.339,0.58
+Thursday,evening and next morning,38,0.339,0.58
+Friday,evening and next morning,24,0.183,0.709
+Saturday,evening and next morning,24,0.183,0.704
+Tuesday,evening only,77,0.925,0.089

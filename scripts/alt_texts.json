@@ -1,0 +1,32 @@
+{
+ "heartbeat": {
+  "title": "At half past midnight almost everyone can get home. Then the city starts to blink.",
+  "short": "Line chart: share of Milan's residents who would be home within an hour, for every minute of departure from Piazza del Duomo between 22:00 and 06:00, on a Tuesday and on a Saturday night. The long description follows.",
+  "long": "Both lines stay close to 99% until 00:30. After the last metro leaves the Duomo at 00:39 they fall and begin to go up and down every half hour, when the night buses leave. Between 02:00 and 02:59 the mean is 58% on Tuesday, a thick line, and 70% on Saturday, a thin line above it. The lowest points are 46% on Tuesday at 02:30 and 57% on Saturday at 02:31. From about 04:30 both lines climb again; after 05:00 Tuesday is above Saturday. At 06:00 both are at 99%."
+ },
+ "lights": {
+  "title": "Hour by hour, the edge of Milan switches off",
+  "short": "Twelve small maps of Milan, six hours by two nights. Each dot is a census block; the brighter it is, the more often leaving the Duomo in that hour gets its residents home within 60 minutes. The long description follows.",
+  "long": "Top row, Tuesday night: 95% of residents home within the hour between 00:00 and 00:59, then 73%, 58%, 59%, 71% and 97% between 05:00 and 05:59. Bottom row, Saturday night: 95%, 79%, 70%, 70%, 73% and 94%. At midnight the whole city is yellow. Between 02:00 and 03:59 the centre stays yellow, with bright arms along the night buses that replace the metro, while the north west, the north, the far west and the south turn blue. On Saturday some of those areas, mostly in the north west and in the south, stay partly lit."
+ },
+ "piano": {
+  "title": "88 neighbourhoods, 88 piano keys: on a Tuesday night, 38 fall silent",
+  "short": "Piano roll with one column for each of Milan's 88 neighbourhoods, above a keyboard with 88 keys. Time goes down from 20:00 to 06:00. A column is lit while at least half of the residents would be home within the hour. The long description follows.",
+  "long": "Columns are ordered by distance: the farthest neighbourhood is on the left, over the low notes, the closest to the Duomo on the right, over the high notes. On the right almost all the columns are lit from top to bottom. On the left most of them stop between 00:13 and 02:15 and start again between 03:16 and 05:46: in the dark gap you read the name, for example Quarto Oggiaro from 00:56 to 05:08, Bicocca from 01:12 to 04:43. In the middle many columns are broken into short pieces, one for each half-hourly night bus. Three small neighbourhoods are never lit and one key, Parco Sempione, has no residents."
+ },
+ "cinderella": {
+  "title": "The pumpkin arrives between 00:13 and 02:15",
+  "short": "Bubble chart on a time axis from 00:10 to 02:20: the Cinderella hour of 37 neighbourhoods on a Tuesday night. The size of a bubble is the number of residents. Full bubbles are dark on both nights, rings are saved on Saturday. The long description follows.",
+  "long": "The first is Chiaravalle at 00:13. A group of small neighbourhoods in the west follows between 00:34 and 00:41: Muggiano, Figino, Quinto Romano, Trenno, Quarto Cagnino. Quarto Oggiaro, a large ring with 31,000 residents, is at 00:56. The largest group is between 01:11 and 01:48, with Bicocca at 01:12 and the two largest rings, Villapizzone and Niguarda, at 01:26 and 01:27. The last three are at 02:15: Baggio, Forze Armate and Lorenteggio. Roserio, with 237 residents, turns dark at 20:32 and is not on the axis."
+ },
+ "saturday": {
+  "title": "Saturday's night buses save 14 neighbourhoods. The other 24 stay dark.",
+  "short": "Two groups of horizontal bars on a time axis from 22:00 to 06:00: the time each neighbourhood spends in the dark on a Tuesday night, upper bar, and on a Saturday night, lower bar. The long description follows.",
+  "long": "Left group, 14 neighbourhoods with one bar only: they go dark on Tuesday and not on Saturday. Among them Quarto Oggiaro, from 00:56 to 05:08, Villapizzone, from 01:26 to 04:24, and Niguarda, from 01:27 to 04:38. Right group, 24 neighbourhoods with two bars: dark on both nights. In 18 of them the Saturday bar is longer, mostly because on Sunday the first buses leave later. Baggio is dark from 02:15 to 04:38 on Tuesday and from 02:12 to 05:08 on Saturday; Bicocca from 01:12 to 04:43 and from 01:27 to 04:39."
+ },
+ "swell": {
+  "title": "At two in the morning Milan is almost three times bigger",
+  "short": "Two round maps with the Duomo in the centre and the same scale. Each dot is a neighbourhood, in its real direction, but its distance is the number of minutes it takes to get there. The long description follows.",
+  "long": "On the left, leaving between 18:00 and 18:59, all 84 neighbourhoods are inside the circle of one hour, crowded near the centre: the typical trip home takes 27 minutes. On the right, leaving between 02:00 and 02:59 on a Tuesday night, only 44 are inside that circle. The others are spread out to four hours: Maciachini and Gratosoglio near two hours, Bicocca, Adriano and Vigentino near three, Quarto Oggiaro, Bovisasca, Trenno and Lambrate between three and four. The typical trip takes 78 minutes."
+ }
+}

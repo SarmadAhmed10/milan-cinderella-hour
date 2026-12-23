@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milan's piano: 88 neighbourhoods, 88 keys, one night</title>
+<meta name="description" content="Listen to a night in Milan. Each of the 88 neighbourhoods is a piano key, struck at the minute its last ride home leaves.">
+<style>
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url(fonts/AtkinsonHyperlegibleNext-Regular.ttf); font-weight: 400; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url(fonts/AtkinsonHyperlegibleNext-SemiBold.ttf); font-weight: 600; }
+@font-face { font-family: "Atkinson Hyperlegible Next"; src: url(fonts/AtkinsonHyperlegibleNext-Bold.ttf); font-weight: 700; }
+@font-face { font-family: "Atkinson Hyperlegible Mono"; src: url(fonts/AtkinsonHyperlegibleMono-Regular.ttf); font-weight: 400; }
+:root { --night: #0f1631; --ink: #f6f2e7; --soft: #b9c1de; --line: #39436f; --light: #ffd56b; --tue: #f0762b; --sat: #5a9cf2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--ink); font: 18px/1.55 "Atkinson Hyperlegible Next", sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { font-size: clamp(32px, 5.6vw, 58px); line-height: 1.05; margin: 0 0 14px; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font-size: 24px; margin: 44px 0 8px; }
+p { max-width: 68ch; margin: 0 0 14px; }
+a { color: var(--light); }
+.now { display: grid; grid-template-columns: auto 1fr; gap: 4px 28px; align-items: end; margin: 26px 0 12px; }
+@media (max-width: 640px) { .now { grid-template-columns: 1fr; } #count { min-height: 84px; } }
+#clock { font: 400 clamp(46px, 9vw, 84px)/1 "Atkinson Hyperlegible Mono", monospace; }
+#count { font-size: 19px; min-height: 58px; align-self: center; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 10px 0 16px; }
+button { font: 600 17px/1 "Atkinson Hyperlegible Next", sans-serif; color: var(--ink); background: none; border: 1.5px solid var(--soft); border-radius: 8px; padding: 13px 18px; cursor: pointer; min-height: 46px; }
+button[aria-pressed="true"] { border-color: var(--light); color: var(--light); }
+#play { background: var(--light); border-color: var(--light); color: var(--night); min-width: 112px; }
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible { outline: 3px solid var(--sat); outline-offset: 3px; }
+input[type="range"] { flex: 1 1 260px; accent-color: var(--light); height: 30px; }
+canvas { width: 100%; display: block; }
+select { font: 17px "Atkinson Hyperlegible Next", sans-serif; background: #182150; color: var(--ink); border: 1.5px solid var(--soft); border-radius: 8px; padding: 11px 12px; max-width: 100%; }
+#answer { margin-top: 14px; min-height: 58px; font-size: 20px; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+caption { text-align: left; color: var(--soft); padding: 8px 0; }
+th, td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+summary { cursor: pointer; font-weight: 600; padding: 10px 0; }
+footer { margin-top: 48px; color: var(--soft); font-size: 16px; border-top: 1px solid var(--line); padding-top: 18px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Milan has 88 neighbourhoods. A piano has 88 keys.</h1>
+<p>Leave Piazza del Duomo at half past midnight and almost everybody in Milan would be home within the hour by public transport. Then the last rides leave, and one neighbourhood after the other goes dark. Here you can hear it: eight hours of a night in one minute.</p>
+<p>Each key is a neighbourhood. <strong>Low notes are far from the Duomo, high notes are close to it.</strong> A key is struck when its last ride home leaves, and again, softly, when the way home opens in the morning. The low chord underneath is the city: the louder it is, the more residents can get home.</p>
+
+<div class="now"><div id="clock" aria-hidden="true">22:00</div><div id="count" role="status"></div></div>
+<div class="controls">
+  <button id="play" type="button">Play</button>
+  <button id="tue" type="button" aria-pressed="true">Tuesday night</button>
+  <button id="sat" type="button" aria-pressed="false">Saturday night</button>
+  <input id="time" type="range" min="0" max="480" step="1" value="0" aria-label="Time of the night, from 22:00 to 06:00">
+</div>
+<canvas id="roll" role="img" aria-label="Piano roll of the night. Each of the 88 columns is a neighbourhood, from the farthest on the left to the closest to the Duomo on the right. A column is lit while at least half of its residents could be home within the hour. All the values are in the table below."></canvas>
+<audio id="sound" preload="auto" src="audio/milan-tuesday.mp3"></audio>
+
+<h2>When does your neighbourhood go dark?</h2>
+<p><label for="find">Choose a neighbourhood:</label><br><select id="find"></select></p>
+<p id="answer" role="status"></p>
+
+<details>
+<summary>All 88 neighbourhoods as a table</summary>
+<div class="scroll"><table id="table"><caption>The last minute to leave Piazza del Duomo and be home within the hour, and the minute from which it is possible again.</caption>
+<thead><tr><th>Neighbourhood</th><th class="n">Residents</th><th class="n">Km from Duomo</th><th>Tuesday night</th><th>Saturday night</th></tr></thead><tbody></tbody></table></div>
+</details>
+
+<h2>How it is made</h2>
+<p>The times come from the planned timetables of 15 and 19 December 2026. A neighbourhood goes dark when, for an hour or more, fewer than half of its residents could be home within 60 minutes, counting the wait, the ride, the changes and the walk. Monday to Thursday nights are like Tuesday, Sunday almost the same, and Friday is like Saturday. Delays and strikes are not in the data.</p>
+<p>The sound is calculated from the data with a short Python program. It is not a recording and no AI music tool was used. The code of the page and of the sound was written with an AI assistant (Claude) and is declared in the project.</p>
+<footer>
+<p>«Milan's piano» by Sarmad Ahmed is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. It is the alternative output of the project work «Milan's Cinderella hour», Data Visualization 2026/27, University of Milano-Bicocca. <a href="https://github.com/SarmadAhmed10/milan-cinderella-hour">Data, code and report</a>.</p>
+<p>Data: City of Milan and AMAT, timetable (GTFS, version 426) and neighbourhoods (NIL), CC BY 4.0; Trenord on Open Data Lombardia, train timetable, CC BY 4.0; Istat, residents by census block 2023, CC BY 4.0. Typeface: Atkinson Hyperlegible, SIL Open Font License.</p>
+</footer>
+</main>
+<script src="data.js"></script>
+<script>
+const D = window.NIGHT, $ = id => document.getElementById(id), sound = $("sound"), LENGTH = 60, SPAN = 480;
+let night = "tue", minute = 0;
+const clock = m => { const t = (22 * 60 + Math.round(m)) % 1440; return String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"); };
+const isOn = (key, m) => !!key[night] && key[night].on.some(([a, b]) => m >= a && m < b);
+const black = new Set([1, 4, 6, 9, 11]);                       // from A: A#, C#, D#, F#, G#
+
+function draw() {
+  const canvas = $("roll"), width = canvas.clientWidth, height = Math.min(560, Math.max(330, width * 0.52)), scale = devicePixelRatio || 1;
+  if (canvas.width !== Math.round(width * scale) || canvas.height !== Math.round(height * scale)) {
+    canvas.width = Math.round(width * scale); canvas.height = Math.round(height * scale); canvas.style.height = height + "px";
+  }
+  const c = canvas.getContext("2d"), left = width > 640 ? 58 : 44, unit = (width - left) / 88, keys = Math.max(46, height * 0.16), roll = height - keys - 6;
+  c.setTransform(scale, 0, 0, scale, 0, 0); c.clearRect(0, 0, width, height);
+  c.font = (width > 640 ? 14 : 12) + 'px "Atkinson Hyperlegible Mono", monospace'; c.textBaseline = "middle";
+  for (let h = 0; h <= 8; h++) {
+    const y = 8 + h / 8 * (roll - 16);
+    c.fillStyle = "#39436f"; c.fillRect(left, y, width - left, 1);
+    if (width > 640 || h % 2 === 0) { c.fillStyle = "#b9c1de"; c.fillText(clock(h * 60), 0, y); }
+  }
+  const y = m => 8 + m / SPAN * (roll - 16);
+  D.keys.forEach((key, k) => {
+    const x = left + k * unit;
+    if (key[night]) for (const [a, b] of key[night].on) {
+      const past = Math.min(b, Math.max(a, minute));
+      c.fillStyle = "#ffd56b"; if (past > a) c.fillRect(x + unit * .1, y(a), unit * .8, y(past) - y(a));
+      c.fillStyle = "#8b7a55"; if (b > past) c.fillRect(x + unit * .1, y(past), unit * .8, y(b) - y(past));
+    }
+  });
+  c.fillStyle = "#f6f2e7"; c.fillRect(left, y(minute) - 1, width - left, 2);
+  D.keys.forEach((key, k) => {                                  // white keys first, then the black ones
+    if (black.has(k % 12)) return;
+    c.fillStyle = isOn(key, minute) ? "#ffd56b" : "#4a5585"; c.fillRect(left + k * unit + .5, roll + 6, unit - 1, keys);
+  });
+  D.keys.forEach((key, k) => {
+    if (!black.has(k % 12)) return;
+    c.fillStyle = isOn(key, minute) ? "#c99a35" : "#1c2550"; c.fillRect(left + k * unit + .5, roll + 6, unit - 1, keys * .62);
+    c.fillStyle = "#0a0f24"; c.fillRect(left + k * unit + .5, roll + 6 + keys * .62, unit - 1, keys * .38);
+  });
+}
+function update() {
+  const lit = D.keys.filter(k => isOn(k, minute)).length, part = Math.round(100 * D.city[night][Math.round(minute)]);
+  $("clock").textContent = clock(minute); $("time").value = minute; $("time").setAttribute("aria-valuetext", clock(minute));
+  $("count").innerHTML = `<strong>${part}% of residents</strong> would be home within the hour.<br>${lit} of 87 inhabited neighbourhoods are lit.`;
+  draw();
+}
+function tick() { if (sound.paused) return; minute = Math.min(SPAN, sound.currentTime / LENGTH * SPAN); update(); requestAnimationFrame(tick); }
+function choose(name) {
+  const time = sound.currentTime, playing = !sound.paused; night = name;
+  sound.src = name === "tue" ? "audio/milan-tuesday.mp3" : "audio/milan-saturday.mp3";
+  sound.addEventListener("loadedmetadata", () => { sound.currentTime = time; if (playing) sound.play().then(tick); }, { once: true });
+  for (const n of ["tue", "sat"]) $(n).setAttribute("aria-pressed", String(n === name)); update();
+}
+$("play").onclick = () => sound.paused ? sound.play().then(tick) : sound.pause();
+sound.onplay = () => $("play").textContent = "Pause";
+sound.onpause = () => $("play").textContent = "Play";
+$("tue").onclick = () => choose("tue"); $("sat").onclick = () => choose("sat");
+$("time").oninput = e => { minute = +e.target.value; sound.currentTime = minute / SPAN * LENGTH; update(); };
+
+const say = (key, n) => !key[n] ? "nobody lives here" : key[n].kind === "stays on" ? "stays connected all night" :
+  key[n].kind === "out of reach" ? "more than an hour away even in the evening" : `goes dark after ${key[n].last}, back at ${key[n].back}`;
+const names = [...D.keys].sort((a, b) => a.name.localeCompare(b.name, "it"));
+$("find").innerHTML = names.map(k => `<option${k.name === "Bicocca" ? " selected" : ""}>${k.name}</option>`).join("");
+const answer = () => { const k = D.keys.find(x => x.name === $("find").value);
+  $("answer").innerHTML = `<strong>${k.name}</strong> on a Tuesday night: ${say(k, "tue")}.<br>On a Saturday night: ${say(k, "sat")}.`; };
+$("find").onchange = answer; answer();
+document.querySelector("#table tbody").innerHTML = names.map(k => `<tr><td>${k.name}</td><td class="n">${k.residents.toLocaleString("en")}</td><td class="n">${k.km.toFixed(1)}</td><td>${say(k, "tue")}</td><td>${say(k, "sat")}</td></tr>`).join("");
+addEventListener("resize", draw); document.fonts.ready.then(update); update();
+</script>
+</body>
+</html>

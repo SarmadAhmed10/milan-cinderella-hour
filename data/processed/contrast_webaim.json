@@ -1,0 +1,106 @@
+[
+ {
+  "front": "#f6f2e7",
+  "back": "#0f1631",
+  "what": "main text",
+  "ratio": 15.9,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#b9c1de",
+  "back": "#0f1631",
+  "what": "axis and secondary text",
+  "ratio": 9.95,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#ffd56b",
+  "back": "#0f1631",
+  "what": "lit, yellow",
+  "ratio": 12.7,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#5865a3",
+  "back": "#0f1631",
+  "what": "dark block, slate blue",
+  "ratio": 3.22,
+  "AA": "fail",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#f0762b",
+  "back": "#0f1631",
+  "what": "Tuesday, orange",
+  "ratio": 6.21,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#5a9cf2",
+  "back": "#0f1631",
+  "what": "Saturday, blue",
+  "ratio": 6.33,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#f0762b",
+  "back": "#5a9cf2",
+  "what": "Tuesday against Saturday",
+  "ratio": 1.01,
+  "AA": "fail",
+  "AALarge": "fail"
+ },
+ {
+  "front": "#ffd56b",
+  "back": "#5865a3",
+  "what": "lit against dark",
+  "ratio": 3.93,
+  "AA": "fail",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#39436f",
+  "back": "#0f1631",
+  "what": "grid lines",
+  "ratio": 1.87,
+  "AA": "fail",
+  "AALarge": "fail"
+ },
+ {
+  "front": "#f0762b",
+  "back": "#182150",
+  "what": "orange dot on the one hour disc",
+  "ratio": 5.34,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#ffd56b",
+  "back": "#182150",
+  "what": "yellow dot on the one hour disc",
+  "ratio": 10.9,
+  "AA": "pass",
+  "AALarge": "pass"
+ },
+ {
+  "front": "#ffd56b",
+  "back": "#f0762b",
+  "what": "yellow dot against orange dot",
+  "ratio": 2.04,
+  "AA": "fail",
+  "AALarge": "fail"
+ },
+ {
+  "front": "#0f1631",
+  "back": "#efe9d9",
+  "what": "text on white keys",
+  "ratio": 14.6,
+  "AA": "pass",
+  "AALarge": "pass"
+ }
+]

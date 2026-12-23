@@ -1,0 +1,88 @@
+nil_id,neighbourhood,official_name,residents,km_from_duomo,bearing,tue_kind,tue_evening_share,tue_dark_minutes,tue_last,tue_back,tue_minutes_18,tue_minutes_02,sat_kind,sat_evening_share,sat_dark_minutes,sat_last,sat_back,sat_minutes_18,sat_minutes_02
+1,Duomo,DUOMO,16231,0.44,233.4,stays on,1.0,0,,,10.8,13.0,stays on,1.0,0,,,11.0,12.9
+2,Brera,BRERA,17807,1.2,351.6,stays on,1.0,0,,,15.2,21.6,stays on,1.0,0,,,15.5,21.6
+3,Giardini P.ta Venezia,GIARDINI P.TA VENEZIA,46,1.58,47.1,stays on,1.0,0,,,9.6,25.0,stays on,1.0,0,,,10.1,25.0
+4,Guastalla,GUASTALLA,15735,1.07,104.6,stays on,1.0,0,,,14.3,21.2,stays on,1.0,0,,,14.8,20.5
+5,Porta Vigentina,PORTA VIGENTINA - PORTA LODOVICA,13842,1.45,169.4,stays on,1.0,0,,,16.5,23.3,stays on,1.0,0,,,16.9,21.1
+6,Porta Ticinese,PORTA TICINESE - CONCA DEL NAVIGLIO,19512,1.71,204.3,stays on,1.0,0,,,20.8,28.4,stays on,1.0,0,,,21.4,24.9
+7,Magenta,MAGENTA - S. VITTORE,17707,1.5,265.4,stays on,1.0,0,,,16.8,24.7,stays on,1.0,0,,,17.4,24.8
+9,Porta Garibaldi,PORTA GARIBALDI - PORTA NUOVA,6277,2.05,2.5,stays on,1.0,0,,,19.9,33.0,stays on,1.0,0,,,20.0,33.3
+10,Stazione Centrale,STAZIONE CENTRALE - PONTE SEVESO,17042,2.7,25.4,stays on,1.0,0,,,16.5,35.3,stays on,1.0,0,,,17.0,35.1
+11,Isola,ISOLA,22381,2.95,358.2,stays on,1.0,0,,,20.9,42.2,stays on,1.0,0,,,21.2,42.3
+12,Maciachini,MACIACHINI - MAGGIOLINA,24852,3.82,8.5,goes dark,1.0,95,01:48,03:24,24.0,113.7,stays on,1.0,10,,,25.0,54.8
+13,Greco,GRECO - SEGNANO,15720,4.45,18.0,goes dark,1.0,148,01:27,03:56,27.9,146.3,stays on,1.0,19,,,28.9,63.9
+14,Niguarda,NIGUARDA - CA' GRANDA - PRATO CENTENARO - Q.RE FULVIO TESTI,35423,5.72,6.0,goes dark,1.0,190,01:27,04:38,32.1,157.5,stays on,1.0,20,,,33.4,65.0
+15,Bicocca,BICOCCA,8682,6.16,16.1,goes dark,1.0,210,01:12,04:43,30.4,182.9,goes dark,1.0,191,01:27,04:39,31.4,75.8
+16,Gorla,GORLA - PRECOTTO,28896,5.9,28.8,stays on,1.0,2,,,24.9,46.6,stays on,1.0,2,,,25.1,46.6
+17,Adriano,ADRIANO,17267,6.9,38.6,goes dark,1.0,181,01:19,04:21,37.7,171.5,goes dark,1.0,206,01:19,04:46,38.5,173.9
+18,Cimiano,CIMIANO - ROTTOLE - Q.RE FELTRE,19261,5.22,51.3,stays on,0.999,13,,,31.1,57.8,stays on,0.998,13,,,31.7,57.8
+19,Padova - Crescenzago,PADOVA - TURRO - CRESCENZAGO,34852,5.43,40.3,stays on,1.0,15,,,29.2,59.7,stays on,1.0,15,,,30.3,59.7
+20,Loreto - NoLo,LORETO - CASORETTO - NOLO,40192,3.85,40.6,stays on,1.0,0,,,19.7,40.8,stays on,1.0,0,,,20.1,40.8
+21,Buenos Aires,BUENOS AIRES - PORTA VENEZIA - PORTA MONFORTE,61913,2.37,54.2,stays on,1.0,0,,,17.7,37.3,stays on,1.0,0,,,18.4,34.9
+22,Città Studi,CITTA' STUDI,35792,3.49,66.1,stays on,1.0,6,,,24.1,50.7,stays on,1.0,0,,,25.2,47.2
+23,Lambrate - Ortica,LAMBRATE - ORTICA,12228,4.6,70.5,goes dark,1.0,211,01:19,04:51,33.1,201.0,stays on,1.0,8,,,34.9,53.5
+24,Parco Forlanini,PARCO FORLANINI - CAVRIANO,2238,5.08,83.6,goes dark,0.984,231,01:15,05:07,35.5,208.4,stays on,0.99,14,,,38.0,55.2
+25,Corsica,CORSICA,19552,3.17,90.4,stays on,1.0,2,,,21.2,47.2,stays on,1.0,0,,,22.5,37.0
+26,XXII Marzo,XXII MARZO,32255,1.93,99.0,stays on,1.0,0,,,21.4,42.8,stays on,1.0,0,,,21.8,33.2
+27,Porta Romana,PTA ROMANA,17053,1.99,141.1,stays on,1.0,0,,,15.5,30.5,stays on,1.0,0,,,16.0,26.9
+28,Calvairate,UMBRIA - MOLISE - CALVAIRATE,22926,2.68,119.8,stays on,1.0,8,,,24.8,53.4,stays on,1.0,1,,,25.5,48.6
+29,Ortomercato,ORTOMERCATO,3742,3.17,114.5,stays on,1.0,9,,,27.1,54.1,stays on,1.0,3,,,27.6,49.8
+30,Taliedo - Forlanini,TALIEDO - MORSENCHIO - Q.RE FORLANINI,19192,4.6,107.6,goes dark,1.0,142,01:33,03:56,32.6,145.6,stays on,1.0,2,,,33.9,44.1
+31,Ponte Lambro,MONLUE' - PONTE LAMBRO,4718,6.27,112.6,goes dark,1.0,232,00:25,04:18,32.3,168.5,goes dark,1.0,267,00:25,04:53,34.4,203.5
+32,Triulzo Superiore,TRIULZO SUPERIORE,1248,6.36,131.0,stays on,1.0,6,,,26.4,50.8,stays on,1.0,6,,,27.1,50.8
+33,Rogoredo,ROGOREDO - SANTA GIULIA,11443,5.35,126.8,stays on,1.0,4,,,25.5,48.8,stays on,1.0,2,,,28.0,48.4
+34,Chiaravalle,CHIARAVALLE,1053,6.67,143.0,goes dark,1.0,291,00:13,05:05,39.4,215.4,goes dark,1.0,321,00:13,05:35,42.0,245.4
+35,Corvetto,LODI - CORVETTO,34369,3.74,136.8,stays on,1.0,0,,,18.2,37.1,stays on,1.0,0,,,18.7,37.1
+36,Scalo Romana,SCALO ROMANA,11079,3.36,149.1,goes dark,1.0,190,01:32,04:43,24.5,181.7,goes dark,1.0,191,01:32,04:44,25.5,194.1
+37,Morivione,MORIVIONE,7634,2.76,171.8,goes dark,1.0,160,01:32,04:13,27.1,163.1,stays on,1.0,0,,,28.7,35.3
+38,Vigentino,VIGENTINO - Q.RE FATIMA,15769,3.98,165.5,goes dark,1.0,167,01:32,04:20,33.3,169.6,stays on,1.0,0,,,34.7,37.6
+39,Quintosole,QUINTOSOLE,893,7.51,170.9,goes dark,0.777,311,00:34,05:46,56.4,192.4,goes dark,0.529,296,00:34,05:31,59.5,241.4
+40,Ronchetto delle Rane,RONCHETTO DELLE RANE,721,6.98,185.9,goes dark,0.86,164,01:42,04:27,48.9,110.9,stays on,0.806,6,,,52.7,50.6
+41,Gratosoglio,GRATOSOGLIO - Q.RE MISSAGLIA - Q.RE TERRAZZE,18387,6.02,192.8,goes dark,0.984,93,01:42,03:16,41.4,105.5,stays on,0.982,0,,,44.6,44.0
+42,Chiesa Rossa,STADERA - CHIESA ROSSA - Q.RE TORRETTA - CONCA FALLATA,29104,3.81,195.1,stays on,0.999,17,,,31.4,61.5,stays on,0.999,0,,,32.7,38.1
+43,Tibaldi,TIBALDI,11444,2.81,195.2,stays on,1.0,7,,,28.1,53.7,stays on,1.0,0,,,28.4,34.0
+44,Conchetta,PORTA TICINESE - CONCHETTA,18030,2.29,221.6,stays on,1.0,0,,,25.1,43.9,stays on,1.0,0,,,26.1,39.2
+45,San Cristoforo,MONCUCCO - SAN CRISTOFORO,13211,3.57,223.0,stays on,1.0,4,,,33.1,49.0,stays on,1.0,4,,,33.0,48.8
+46,Barona,BARONA,16408,4.57,216.8,goes dark,1.0,153,01:42,04:16,36.6,152.1,goes dark,1.0,185,01:42,04:48,36.6,192.0
+47,Cantalupa,CANTALUPA,529,5.52,206.7,goes dark,0.995,274,00:50,05:25,39.1,234.5,goes dark,0.87,274,00:50,05:25,51.5,234.5
+48,Ronchetto sul Naviglio,RONCHETTO SUL NAVIGLIO - Q.RE LODOVICO IL MORO,14393,4.73,235.1,goes dark,1.0,134,01:27,03:42,36.5,130.5,goes dark,1.0,146,01:27,03:54,36.5,140.4
+49,Giambellino,GIAMBELLINO,30515,4.23,245.2,stays on,1.0,5,,,27.9,50.1,stays on,1.0,5,,,28.6,50.1
+50,Porta Genova,PORTA GENOVA,15693,2.47,243.4,stays on,1.0,0,,,23.6,41.7,stays on,1.0,0,,,24.3,41.3
+51,Porta Magenta,PORTA MAGENTA,26748,2.65,262.8,stays on,1.0,0,,,22.0,40.2,stays on,1.0,0,,,22.6,39.8
+52,Bande Nere,BANDE NERE,43083,4.07,262.6,stays on,1.0,24,,,25.3,59.7,stays on,1.0,23,,,26.1,60.6
+53,Lorenteggio,LORENTEGGIO,14756,5.35,255.9,goes dark,1.0,132,02:15,04:28,28.9,65.6,stays on,1.0,29,,,29.7,66.5
+54,Muggiano,MUGGIANO,3014,9.41,261.1,goes dark,0.998,281,00:36,05:18,51.6,198.7,goes dark,0.904,324,00:36,after 06:00,54.2,204.7
+55,Baggio,BAGGIO - Q.RE DEGLI OLMI - Q.RE VALSESIA,28727,7.87,266.2,goes dark,0.998,142,02:15,04:38,41.1,75.0,goes dark,0.997,175,02:12,05:08,42.7,76.0
+56,Forze Armate,FORZE ARMATE,22896,6.16,265.5,goes dark,1.0,135,02:15,04:31,32.5,68.1,goes dark,1.0,168,02:12,05:01,34.1,69.1
+57,San Siro,SAN SIRO,25083,4.09,280.0,stays on,1.0,24,,,28.3,61.5,stays on,1.0,23,,,28.8,62.5
+58,De Angeli,DE ANGELI - MONTE ROSA,21362,3.35,288.1,stays on,1.0,0,,,20.1,34.9,stays on,1.0,0,,,21.0,35.0
+59,Tre Torri,TRE TORRI,2384,2.88,295.7,stays on,1.0,0,,,22.5,37.4,stays on,1.0,0,,,23.1,37.4
+60,Stadio,STADIO - IPPODROMI,12671,5.19,283.3,goes dark,1.0,143,01:26,03:50,31.2,139.9,goes dark,1.0,164,02:12,04:57,31.6,79.1
+61,Quarto Cagnino,QUARTO CAGNINO,9724,6.35,278.4,goes dark,1.0,249,00:41,04:51,38.3,192.2,goes dark,1.0,230,01:26,05:17,38.5,85.2
+62,Quinto Romano,QUINTO ROMANO,4645,7.89,280.1,goes dark,1.0,254,00:36,04:51,42.6,192.0,goes dark,1.0,238,01:26,05:25,42.9,85.1
+63,Figino,FIGINO,2485,9.51,288.6,goes dark,1.0,258,00:36,04:55,46.9,196.1,goes dark,1.0,284,00:36,05:21,45.0,196.1
+64,Trenno,TRENNO,4080,7.56,294.1,goes dark,1.0,255,00:41,04:57,38.6,206.7,goes dark,1.0,268,00:41,05:10,38.3,206.4
+65,Gallaratese,Q.RE GALLARATESE - Q.RE SAN LEONARDO - LAMPUGNANO,31336,7.05,300.4,stays on,1.0,9,,,29.4,50.7,stays on,1.0,9,,,30.0,50.7
+66,QT8,QT 8,3941,4.63,300.4,stays on,1.0,0,,,24.3,41.2,stays on,1.0,0,,,25.0,41.2
+67,Portello,PORTELLO,8884,3.53,310.4,stays on,1.0,11,,,27.9,54.5,stays on,1.0,3,,,29.2,46.2
+68,Pagano,PAGANO,17640,2.36,296.4,stays on,1.0,0,,,19.7,34.4,stays on,1.0,0,,,20.2,34.4
+69,Sarpi,SARPI,31498,2.44,323.6,stays on,1.0,3,,,24.3,34.9,stays on,1.0,0,,,24.8,34.8
+70,Ghisolfa,GHISOLFA,18201,3.57,324.0,stays on,1.0,12,,,31.2,56.3,stays on,1.0,8,,,31.8,51.3
+71,Villapizzone,VILLAPIZZONE - CAGNOLA - BOLDINASCO,39284,4.9,316.1,goes dark,1.0,177,01:26,04:24,35.3,156.7,stays on,1.0,9,,,35.8,50.9
+72,Certosa - Musocco,MAGGIORE - MUSOCCO - CERTOSA,9279,7.36,308.3,goes dark,1.0,206,01:26,04:53,40.7,200.0,goes dark,1.0,225,01:26,05:12,41.3,218.3
+73,Cascina Merlata,CASCINA MERLATA,951,9.81,313.0,out of reach,0.317,601,,,62.8,284.3,out of reach,0.333,601,,,62.8,329.3
+74,Roserio,ROSERIO,237,8.74,315.8,goes dark,0.817,546,20:32,05:39,49.7,229.5,goes dark,0.785,594,20:06,after 06:00,55.0,inf
+75,Stephenson,STEPHENSON,159,7.5,314.1,goes dark,0.99,216,01:26,05:03,43.7,189.0,goes dark,0.973,181,01:26,04:28,46.4,178.0
+76,Quarto Oggiaro,QUARTO OGGIARO - VIALBA - MUSOCCO,30753,6.89,323.7,goes dark,1.0,251,00:56,05:08,39.0,205.7,stays on,1.0,19,,,40.7,60.8
+77,Bovisa,BOVISA,13263,4.52,335.8,stays on,1.0,10,,,28.9,54.6,stays on,1.0,10,,,30.1,54.6
+78,Farini,FARINI,3563,3.65,340.7,stays on,1.0,3,,,23.7,49.5,stays on,1.0,3,,,25.1,49.5
+79,Dergano,DERGANO,21334,4.25,347.5,stays on,1.0,1,,,23.1,48.3,stays on,1.0,1,,,23.6,48.3
+80,Affori,AFFORI,24298,5.74,346.8,stays on,1.0,7,,,24.2,52.1,stays on,1.0,7,,,24.8,52.1
+81,Bovisasca,BOVISASCA,7261,6.36,335.9,goes dark,1.0,258,00:56,05:15,35.9,225.4,stays on,1.0,32,,,39.6,70.7
+82,Comasina,COMASINA,8942,7.22,342.4,stays on,1.0,13,,,26.6,58.1,stays on,1.0,13,,,27.2,58.1
+83,Bruzzano,BRUZZANO,12292,7.02,349.7,goes dark,1.0,220,01:11,04:52,32.3,195.5,goes dark,1.0,241,01:11,05:13,34.6,209.0
+84,Parco Nord,PARCO NORD,95,6.03,353.6,goes dark,0.998,225,01:11,04:57,37.7,197.8,goes dark,0.998,248,01:11,05:20,39.9,208.4
+85,Parco delle Abbazie,PARCO DELLE ABBAZIE,307,5.79,164.5,goes dark,0.801,287,00:23,05:11,51.0,208.2,goes dark,0.659,304,00:23,05:28,54.4,238.2
+86,Parco dei Navigli,PARCO DEI NAVIGLI,332,5.71,220.1,out of reach,0.281,601,,,inf,inf,out of reach,0.252,601,,,inf,inf
+87,Assiano,ASSIANO,220,10.36,263.3,out of reach,0.078,601,,,inf,inf,out of reach,0.048,601,,,inf,inf
+88,Bosco in Città,PARCO BOSCO IN CITTA',476,7.96,280.9,goes dark,0.875,283,00:36,05:20,48.5,209.4,goes dark,0.877,315,00:36,05:52,50.5,212.3

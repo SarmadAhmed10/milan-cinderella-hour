@@ -1,0 +1,331 @@
+{
+  "success" : true,
+  "result" : {
+    "count" : 1,
+    "results" : [ {
+      "metricsVersion" : "2.0.0",
+      "assessmentDateTime" : "2026-12-14T03:26:34.833805Z",
+      "previousAssessmentDateTime" : "2026-11-20T03:13:04.337812Z",
+      "dataset" : {
+        "score" : 7.0,
+        "maxScore" : 7.5,
+        "metrics" : [ {
+          "metric" : "admsIdentifierAvailability",
+          "property" : "http://www.w3.org/ns/adms#identifier",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "publisherAvailability",
+          "property" : "http://purl.org/dc/terms/publisher",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "accessRightsVocabularyAlignment",
+          "property" : "http://purl.org/dc/terms/accessRights",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "accessRightsAvailability",
+          "property" : "http://purl.org/dc/terms/accessRights",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "landingPageAvailability",
+          "property" : "http://www.w3.org/ns/dcat#landingPage",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "dateModifiedAvailability",
+          "property" : "http://purl.org/dc/terms/modified",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "titleAvailability",
+          "property" : "http://purl.org/dc/terms/title",
+          "importance" : "Mandatory",
+          "weight" : 1.0,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 1.0
+        }, {
+          "metric" : "keywordAvailability",
+          "property" : "http://www.w3.org/ns/dcat#keyword",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "provenanceAvailability",
+          "property" : "http://purl.org/dc/terms/provenance",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "spatialAvailability",
+          "property" : "http://purl.org/dc/terms/spatial",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "categoryAvailability",
+          "property" : "http://www.w3.org/ns/dcat#theme",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "dateIssuedAvailability",
+          "property" : "http://purl.org/dc/terms/issued",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "applicableLegislationAvailability",
+          "property" : "http://data.europa.eu/r5r/applicableLegislation",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "temporalAvailability",
+          "property" : "http://purl.org/dc/terms/temporal",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "findability",
+          "result" : 0,
+          "score" : 0.0
+        }, {
+          "metric" : "descriptionAvailability",
+          "property" : "http://purl.org/dc/terms/description",
+          "importance" : "Mandatory",
+          "weight" : 1.0,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 1.0
+        }, {
+          "metric" : "relationAvailability",
+          "property" : "http://purl.org/dc/terms/relation",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "contactPointAvailability",
+          "property" : "http://www.w3.org/ns/dcat#contactPoint",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "dctIdentifierAvailability",
+          "property" : "http://purl.org/dc/terms/identifier",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        } ],
+        "dataset" : "http://data.europa.eu/88u/dataset/trenord-3z4k-mxz9"
+      },
+      "datasetFinal" : 6.5,
+      "distributions" : [ {
+        "score" : 6.0,
+        "maxScore" : 7.5,
+        "metrics" : [ {
+          "metric" : "formatAvailability",
+          "property" : "http://purl.org/dc/terms/format",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "statusAvailability",
+          "property" : "http://www.w3.org/ns/adms#status",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "formatMediaTypeMachineInterpretable",
+          "property" : "http://purl.org/dc/terms/format",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "interoperability",
+          "result" : 0,
+          "score" : 0.0
+        }, {
+          "metric" : "mediaTypeFromVocabulary",
+          "property" : "http://www.w3.org/ns/dcat#mediaType",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "interoperability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "formatFromVocabulary",
+          "property" : "http://purl.org/dc/terms/format",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "interoperability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "descriptionAvailability",
+          "property" : "http://purl.org/dc/terms/description",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "findability",
+          "result" : 0,
+          "score" : 0.0
+        }, {
+          "metric" : "rightsAvailability",
+          "property" : "http://purl.org/dc/terms/rights",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "dateModifiedAvailability",
+          "property" : "http://purl.org/dc/terms/modified",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "dateIssuedAvailability",
+          "property" : "http://purl.org/dc/terms/issued",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "documentationAvailability",
+          "property" : "http://xmlns.com/foaf/0.1/page",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "downloadUrlStatusCode",
+          "property" : "http://www.w3.org/ns/dcat#downloadURL",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 0,
+          "score" : 0.0
+        }, {
+          "metric" : "knownLicence",
+          "property" : "http://purl.org/dc/terms/license",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "accessUrlStatusCode",
+          "property" : "http://www.w3.org/ns/dcat#accessURL",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 0,
+          "score" : 0.0
+        }, {
+          "metric" : "titleAvailability",
+          "property" : "http://purl.org/dc/terms/title",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "findability",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "accessUrlAvailability",
+          "property" : "http://www.w3.org/ns/dcat#accessURL",
+          "importance" : "Mandatory",
+          "weight" : 1.0,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 1.0
+        }, {
+          "metric" : "downloadUrlAvailability",
+          "property" : "http://www.w3.org/ns/dcat#downloadURL",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "mediaTypeAvailability",
+          "property" : "http://www.w3.org/ns/dcat#mediaType",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "formatMediaTypeNonProprietary",
+          "property" : "http://purl.org/dc/terms/format",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "interoperability",
+          "result" : 1,
+          "score" : 0.5
+        }, {
+          "metric" : "byteSizeAvailability",
+          "property" : "http://www.w3.org/ns/dcat#byteSize",
+          "importance" : "Optional",
+          "weight" : 0.25,
+          "dimension" : "accessibility",
+          "result" : 1,
+          "score" : 0.25
+        }, {
+          "metric" : "licenceAvailability",
+          "property" : "http://purl.org/dc/terms/license",
+          "importance" : "Recommended",
+          "weight" : 0.5,
+          "dimension" : "reusability",
+          "result" : 1,
+          "score" : 0.5
+        } ],
+        "distribution" : "http://data.europa.eu/88u/distribution/0cb8d998-2809-454d-9924-adad8af24b52",
+        "validation" : { },
+        "title" : "No title available"
+      } ],
+      "dataServices" : [ ]
+    } ]
+  }
+}

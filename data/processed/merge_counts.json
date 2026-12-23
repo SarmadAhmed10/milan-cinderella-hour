@@ -1,0 +1,31 @@
+{
+ "residents_rows": 6059,
+ "shapes_rows": 7095,
+ "type_in_shapes": "int",
+ "example": "151460000001",
+ "matched_first": 0,
+ "matched_after": 6059,
+ "shapes_without_residents": 1036,
+ "placeholder_shape_exists": true,
+ "census_neighbourhoods": 87,
+ "register_neighbourhoods": 87,
+ "by_name_exact": 1,
+ "by_name_capitals": 85,
+ "by_number": 87,
+ "only_in_register": [],
+ "names_that_differ": [
+  [
+   "MAGENTA - S. VITTORE",
+   "Magenta - S.Vittore"
+  ],
+  [
+   "NIGUARDA - CA' GRANDA - PRATO CENTENARO - Q.RE FULVIO TESTI",
+   "Niguarda - Ca’ Granda - Prato Centenaro - Q.re Fulvio Testi"
+  ]
+ ],
+ "duomo_census": 16231,
+ "duomo_register": 16650,
+ "city_stops": 4871,
+ "train_stops": 474,
+ "train_stops_with_city_stop": 41
+}

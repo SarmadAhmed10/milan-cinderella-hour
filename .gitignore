@@ -1,0 +1,7 @@
+.venv/
+.rlib/
+__pycache__/
+.DS_Store
+.claude/
+private/
+report/*.html

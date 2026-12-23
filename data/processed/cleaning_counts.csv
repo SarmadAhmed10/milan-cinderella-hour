@@ -1,0 +1,23 @@
+step,what,before,after,note
+A1,ATM: stop times on the days we need,3233562,1794420,
+A2,ATM: same trip and stop order written twice,1794420,1794420,0 found
+A3,ATM: rides that go back in time,1794420,1794420,0 found
+A1,TN: stop times on the days we need,44688,40669,
+A2,TN: same trip and stop order written twice,40669,40669,0 found
+A3,TN: rides that go back in time,40669,40669,0 found
+B1,tue: rides between 18:00 and 09:00,1200349,307649,
+B2,"tue: rides 00:00 to 04:59, with the evening's service day only",21813,17291,the rest is filed under the next day: kept
+B3,tue: rides from or to a stop with no position,307649,307649,0 removed
+B4,"tue: identical rides (checked last, kept)",307649,307649,"560 pairs: two vehicles in the same minute, different trips"
+B1,sat: rides between 18:00 and 09:00,861006,211535,
+B2,"sat: rides 00:00 to 04:59, with the evening's service day only",23945,17548,the rest is filed under the next day: kept
+B3,sat: rides from or to a stop with no position,211535,211535,0 removed
+B4,"sat: identical rides (checked last, kept)",211535,211535,"273 pairs: two vehicles in the same minute, different trips"
+C1,stops used by at least one ride,5479,5345,
+D1,neighbourhoods (NIL),88,88,ids are unique
+E1,2023 residents: census blocks of Milan in the table,6059,6059,1371499 residents
+E2,placeholder block for people with no fixed address,6059,6058,"10038 residents with no home on the map, set aside"
+E3,blocks with at least one resident,6058,5898,
+E4,2021 shapes: Lombardy to Milan,99886,7095,
+E5,2023 residents joined to the 2021 shapes by block code,5898,5898,0 without a shape
+E6,blocks inside a neighbourhood,5898,5898,"0 on the border, given to the nearest one"

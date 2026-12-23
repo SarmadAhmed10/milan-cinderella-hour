@@ -1,0 +1,250 @@
+{
+ "residents": 1361461,
+ "blocks": 5898,
+ "tue_0030": 98.4,
+ "tue_hour_00": 94.6,
+ "tue_hour_01": 72.6,
+ "tue_hour_02": 58.0,
+ "tue_hour_03": 58.8,
+ "tue_hour_04": 71.5,
+ "tue_hour_05": 96.8,
+ "tue_low": 46.3,
+ "tue_low_at": "02:30",
+ "tue_dark": 38,
+ "tue_on": 46,
+ "tue_far": 3,
+ "tue_dark_residents": 462045,
+ "tue_dark_share": 33.9,
+ "sat_0030": 98.4,
+ "sat_hour_00": 95.1,
+ "sat_hour_01": 78.7,
+ "sat_hour_02": 70.4,
+ "sat_hour_03": 69.8,
+ "sat_hour_04": 73.4,
+ "sat_hour_05": 93.9,
+ "sat_low": 57.4,
+ "sat_low_at": "02:31",
+ "sat_dark": 24,
+ "sat_on": 60,
+ "sat_far": 3,
+ "sat_dark_residents": 249242,
+ "sat_dark_share": 18.3,
+ "saved": 14,
+ "saved_residents": 244218,
+ "both": 24,
+ "both_residents": 186109,
+ "longer_on_saturday": 18,
+ "mean_extra": 15.0,
+ "longest_break_on": 24,
+ "longest_break_on_sat": 32,
+ "shortest_spell": 93,
+ "shortest_spell_sat": 146,
+ "typical_18": 26.7,
+ "typical_18_inside": 84,
+ "typical_02": 77.8,
+ "typical_02_inside": 44,
+ "typical_02_sat": 57.3,
+ "typical_02_sat_inside": 53,
+ "times_bigger": 2.9,
+ "first_hour": "00:13",
+ "first_name": "Chiaravalle",
+ "last_hour": "02:15",
+ "last_names": [
+  "Baggio",
+  "Forze Armate",
+  "Lorenteggio"
+ ],
+ "median_hour": "01:19",
+ "before_one": 13,
+ "between": 21,
+ "Bicocca": {
+  "residents": 8682,
+  "tue_last": "01:12",
+  "tue_back": "04:43",
+  "tue_dark_minutes": 210,
+  "sat_last": "01:27",
+  "sat_back": "04:39"
+ },
+ "Quarto Oggiaro": {
+  "residents": 30753,
+  "tue_last": "00:56",
+  "tue_back": "05:08",
+  "tue_dark_minutes": 251
+ },
+ "Adriano": {
+  "residents": 17267,
+  "tue_last": "01:19",
+  "tue_back": "04:21",
+  "tue_dark_minutes": 181,
+  "sat_last": "01:19",
+  "sat_back": "04:46"
+ },
+ "Baggio": {
+  "residents": 28727,
+  "tue_last": "02:15",
+  "tue_back": "04:38",
+  "tue_dark_minutes": 142,
+  "sat_last": "02:12",
+  "sat_back": "05:08"
+ },
+ "qo_0056": 99.3,
+ "qo_0057": 0.0,
+ "who_dark": {
+  "age_20_34": 17.5,
+  "foreign": 20.3,
+  "employed": 45.8,
+  "cars_per_100_families": 77.3
+ },
+ "who_lit": {
+  "age_20_34": 18.1,
+  "foreign": 18.8,
+  "employed": 47.4,
+  "cars_per_100_families": 65.4
+ },
+ "rules": {
+  "as in the project": {
+   "tue": [
+    38,
+    33.9
+   ],
+   "sat": [
+    24,
+    18.3
+   ]
+  },
+  "limit 45 minutes": {
+   "tue": [
+    36,
+    40.4
+   ],
+   "sat": [
+    26,
+    29.1
+   ]
+  },
+  "limit 75 minutes": {
+   "tue": [
+    36,
+    30.4
+   ],
+   "sat": [
+    21,
+    13.9
+   ]
+  },
+  "walks up to 8 minutes": {
+   "tue": [
+    44,
+    41.8
+   ],
+   "sat": [
+    29,
+    26.4
+   ]
+  },
+  "walks up to 15 minutes": {
+   "tue": [
+    25,
+    18.4
+   ],
+   "sat": [
+    10,
+    3.7
+   ]
+  },
+  "1 minute before each ride": {
+   "tue": [
+    36,
+    31.2
+   ],
+   "sat": [
+    18,
+    13.4
+   ]
+  },
+  "5 minutes before each ride": {
+   "tue": [
+    38,
+    34.1
+   ],
+   "sat": [
+    24,
+    18.2
+   ]
+  },
+  "without neighbourhood buses (BdQ)": {
+   "tue": [
+    38,
+    34.0
+   ],
+   "sat": [
+    24,
+    18.4
+   ]
+  },
+  "without trains": {
+   "tue": [
+    38,
+    33.9
+   ],
+   "sat": [
+    24,
+    18.3
+   ]
+  },
+  "ON when 2 residents in 3 are home": {
+   "tue": [
+    44,
+    33.9
+   ],
+   "sat": [
+    27,
+    18.3
+   ]
+  }
+ },
+ "rule_range_tue": [
+  25,
+  44
+ ],
+ "nights": {
+  "Sunday": [
+   36,
+   33.9
+  ],
+  "Monday": [
+   38,
+   33.9
+  ],
+  "Tuesday": [
+   38,
+   33.9
+  ],
+  "Wednesday": [
+   38,
+   33.9
+  ],
+  "Thursday": [
+   38,
+   33.9
+  ],
+  "Friday": [
+   24,
+   18.3
+  ],
+  "Saturday": [
+   24,
+   18.3
+  ],
+  "Tuesday, one day only": [
+   77,
+   92.5
+  ]
+ },
+ "compared": 128280,
+ "different": 0,
+ "register_correlation": 0.998,
+ "register_median_difference": 3.2,
+ "placeholder": 10038,
+ "trips_computed": 8504916
+}
