@@ -91,12 +91,19 @@ def svg(name):
 charts = []
 
 
+def for_screen_readers(text):
+    """Chrome writes an alternative text into the PDF only for <img>, not for drawings. So every drawing gets
+    an empty, transparent image of the same size on top of it, which carries its alternative text."""
+    blank = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"
+    return f'<img src="{blank}" alt="{html.escape(text)}" style="position:absolute;left:0;top:0;width:100%;height:100%">'
+
+
 def chart(name, answers, tool, data, see, limits, width=1160):
     alt = ALT[name]
     charts.append(name)
     source = "Source: " + data + ". All CC BY 4.0"
     page("night", "6 · Visualisations and story", alt["title"],
-         f'<figure role="img" aria-label="{html.escape(alt["short"])}" style="width:{width}px;margin:0 auto">{svg(name)}</figure>'
+         f'<figure style="position:relative;width:{width}px;margin:0 auto">{svg(name)}{for_screen_readers(alt["short"])}</figure>'
          f'<div class="under"><div><p>{see}</p><p class="soft"><b>What it does not show.</b> {limits}</p></div>'
          f'<div class="meta"><b>Chart {len(charts)} · Answers: {answers}</b><br>{source}<br>Tool: {tool}<br>'
          f'{link(f"{REPO}/blob/main/exercises/ex11-accessibility-report.md", "Long description of this chart")}</div></div>')
@@ -220,7 +227,8 @@ def timeline(rows):
         out.append(f'<div style="display:flex;align-items:center;margin-top:16px"><div style="width:148px;font-size:17px">Leave at <span class="mono">{label}</span></div><div style="position:relative;width:{80 * scale}px;height:34px">{bars}</div>'
                    f'<div style="font-size:19px;font-weight:600;white-space:nowrap;padding-left:14px">{total} minutes, {ok}</div></div>')
     mark = 148 + 60 * scale
-    return (f'<div style="position:relative;padding-top:22px"><div style="position:absolute;left:{mark}px;top:0;bottom:-6px;border-left:2px dashed #141a33"></div>'
+    words = "Two trips compared on a line of 60 minutes. " + " ".join(f"Leave at {label}: {total} minutes, {ok}." for label, _, total, ok in rows)
+    return (f'<div style="position:relative;padding-top:22px">{for_screen_readers(words)}<div style="position:absolute;left:{mark}px;top:0;bottom:-6px;border-left:2px dashed #141a33"></div>'
             f'<div style="position:absolute;left:{mark + 7}px;top:-4px;font-size:14px">60 minutes</div>{"".join(out)}</div>')
 
 
@@ -365,7 +373,7 @@ def build(identity):
     total = len(pages) + 1
     who = "<b>Sarmad Ahmed</b>" + (f", student ID {identity['student_id']}, {identity['email']}" if identity else "")
     cover = f"""<section class="page night" style="padding:0">
-<div style="position:absolute;right:-6px;top:-10px;width:740px;height:740px" role="img" aria-label="Map of Milan made of dots, one for each census block, between 02:00 and 02:59 on a Tuesday night. The centre and some arms along the night bus lines are yellow: home within the hour. The areas between the arms and the edge of the city are blue: not.">{svg('cover')}</div>
+<div style="position:absolute;right:-6px;top:-10px;width:740px;height:740px">{svg('cover')}{for_screen_readers("Map of Milan made of dots, one for each census block, between 02:00 and 02:59 on a Tuesday night. The centre and some arms along the night bus lines are yellow: home within the hour. The areas between the arms and the edge of the city are blue: not.")}</div>
 <div style="position:absolute;left:60px;top:44px;width:590px;height:632px;display:flex;flex-direction:column">
 <p style="font-size:15.5px;color:var(--soft)">Data Visualization 2026/27, University of Milano-Bicocca<br><b style="color:var(--accent)">Project work, draft for feedback, 23 December 2026.</b> The parts marked «To finish» are still open.</p>
 <h1 style="font-size:78px;line-height:.98;margin:52px 0 24px;letter-spacing:-.025em">Milan's<br>Cinderella<br>hour</h1>

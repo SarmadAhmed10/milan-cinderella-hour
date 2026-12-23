@@ -576,4 +576,50 @@ Good thing I searched: your student number was hiding inside my own clean-up scr
 
 - Command: Remove the student number from the script, search again and commit
 
+**Claude:**
+
+Clean. Creating the public repository on your account and uploading it.
+
+- Command: Create the public GitHub repository and push the project
+
+**Claude:**
+
+The repository is online. Switching on the page with sound, then testing **every link in the PDF** as a stranger who isn't logged in, exactly as the teacher will.
+
+- Command: Turn on the page with sound and test every link of the PDF without login
+
+**Claude:**
+
+While GitHub builds the page, I'm updating your exam tracker and writing you a private oral-exam sheet, because you must be able to explain every part of this without AI.
+
+- Command: Update the exam tracker, write the oral sheet and wait for the page
+- Command: Check the state of the page build and retest two links
+- Command: Save the project in memory for future sessions
+
+**Claude:**
+
+The page is live and all 32 links open without a login. Two last things: fixing the pronouns in my own notes, then seeing the public pages exactly as your teacher will, logged out.
+
+- Command: Fix pronouns in my notes and view the public pages logged out
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+Everything your teacher will open works for a stranger. A last technical check of the PDF (screen reader tags, links, size), then I save the small fix online.
+
+- Command: Check tags, sections and links in the PDF, then push the small fix
+- Used the tool SendUserFile
+- Command: Look at how the PDF is tagged for screen readers
+- Command: Give every chart a real alternative text and rebuild the PDF
+- Looked at the file `(temporary folder)`
+- Looked at the file `(temporary folder)`
+
+**Claude:**
+
+Fixed and verified: all eight drawings now carry their alternative text, with no visible change. Saving online and giving you the corrected file.
+
+- Command: Push the corrected report and confirm that the online copy matches
+- Used the tool SendUserFile
+
 *The conversation goes on after this export. A new export will be added with the final version.*
